@@ -529,8 +529,7 @@ section { padding: 92px 0; }
 }
 
 .install-card-media {
-  grid-template-columns: 82px 1fr 220px;
-  align-items: center;
+  grid-template-columns: 82px 1fr;
 }
 
 .install-num {
@@ -1302,12 +1301,12 @@ section { padding: 92px 0; }
   }
 
   .hero-visual {
-    min-height: 420px;
-    padding: 10px 22px 30px;
+    min-height: 0;
+    padding: 8px 22px 24px;
   }
 
   .hero-video-shell {
-    width: min(82%, 400px);
+    width: min(58%, 300px);
   }
 
   .problem-copy .stress { font-size: 20px; }
@@ -1373,11 +1372,11 @@ section { padding: 92px 0; }
   .contact-note,
   .install-section .wrap { padding: 22px; }
   .hero-kicker { font-size: 18px; }
-  .hero-visual { min-height: 360px; }
+  .hero-visual { min-height: 0; padding: 4px 12px 20px; }
   .hero-video-shell {
-    width: min(90%, 360px);
+    width: min(66%, 240px);
   }
-  .hero-strip { gap: 10px; padding: 10px 16px 18px; }
+  .hero-strip { gap: 10px; padding: 6px 16px 12px; }
   .hero-strip span { font-size: 10px; padding: 8px 12px; }
   .whyus-compare,
   .timeline-tags { grid-template-columns: 1fr; }
