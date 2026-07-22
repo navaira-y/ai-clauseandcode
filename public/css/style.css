@@ -191,8 +191,8 @@ section { padding: 92px 0; }
 }
 
 .brand-badge img {
-  width: 180px;
-  height: auto;
+  height: 40px;
+  width: auto;
 }
 
 .nav-links {
@@ -1273,7 +1273,7 @@ section { padding: 92px 0; }
 @media (max-width: 560px) {
   .site-nav { top: 10px; padding: 0 10px; }
   .site-nav .inner { min-height: 70px; padding: 10px 12px 10px 16px; }
-  .brand-badge img { width: 150px; }
+  .brand-badge img { height: 32px; width: auto; }
   .hero-section,
   .install-section,
   .timeline-section,
