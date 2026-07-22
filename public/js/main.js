@@ -114,4 +114,97 @@ document.addEventListener('DOMContentLoaded', () => {
       lazyVideos.forEach(load);
     }
   }
+
+  /* ---------- Motion layer ---------- */
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const canHover = window.matchMedia('(hover: hover)').matches;
+
+  // Hero entrance: flip .loaded on after first paint
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    document.documentElement.classList.add('loaded');
+  }));
+
+  // Scroll progress bar + nav condense
+  const bar = document.createElement('div');
+  bar.className = 'scroll-progress';
+  document.body.appendChild(bar);
+  const siteNav = document.getElementById('siteNav');
+  const onScroll = () => {
+    const h = document.documentElement;
+    const max = h.scrollHeight - h.clientHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? h.scrollTop / max : 0) + ')';
+    if (siteNav) siteNav.classList.toggle('scrolled', window.scrollY > 40);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Scroll reveal (+ connected-flow groups)
+  const revealEls = Array.from(document.querySelectorAll(
+    '.section-head, #problem .problem-grid > div, .install-card, .install-note, .timeline-card, .invest-copy, .price-card, .whyus-title, .whyus-lead, .whyus-panel, .faq-item, .cta-card'
+  ));
+  revealEls.forEach((el) => {
+    el.classList.add('reveal');
+    const idx = Array.prototype.indexOf.call(el.parentElement.children, el);
+    el.style.transitionDelay = Math.min(idx, 5) * 0.07 + 's';
+  });
+  const flowGroups = Array.from(document.querySelectorAll('.flow-rows'));
+
+  if ('IntersectionObserver' in window) {
+    const revealIO = new IntersectionObserver((entries, obs) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); obs.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    revealEls.forEach((el) => revealIO.observe(el));
+    flowGroups.forEach((el) => revealIO.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add('is-in'));
+    flowGroups.forEach((el) => el.classList.add('is-in'));
+  }
+
+  // Price count-up
+  const amountEl = document.querySelector('.price-row .amount');
+  const priceCard = document.querySelector('.price-card');
+  if (amountEl && priceCard && 'IntersectionObserver' in window) {
+    const target = parseInt(amountEl.textContent.replace(/[^0-9]/g, ''), 10) || 0;
+    const countIO = new IntersectionObserver((entries, obs) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        obs.unobserve(e.target);
+        if (reduce) { amountEl.textContent = target.toLocaleString('en-US'); return; }
+        const dur = 1300;
+        const start = performance.now();
+        const tick = (now) => {
+          const t = Math.min(1, (now - start) / dur);
+          const eased = 1 - Math.pow(1 - t, 3);
+          amountEl.textContent = Math.round(target * eased).toLocaleString('en-US');
+          if (t < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      });
+    }, { threshold: 0.35 });
+    countIO.observe(priceCard);
+  }
+
+  // Cursor spotlight on dark panels
+  if (!reduce && canHover) {
+    document.querySelectorAll('.price-card, .whyus-now').forEach((el) => {
+      el.addEventListener('mousemove', (ev) => {
+        const r = el.getBoundingClientRect();
+        el.style.setProperty('--mx', ((ev.clientX - r.left) / r.width * 100) + '%');
+        el.style.setProperty('--my', ((ev.clientY - r.top) / r.height * 100) + '%');
+      });
+    });
+
+    // Magnetic buttons
+    document.querySelectorAll('.pill-btn').forEach((btn) => {
+      btn.addEventListener('mousemove', (ev) => {
+        const r = btn.getBoundingClientRect();
+        const mx = ev.clientX - (r.left + r.width / 2);
+        const my = ev.clientY - (r.top + r.height / 2);
+        btn.style.transform = 'translate(' + (mx * 0.18).toFixed(1) + 'px,' + (my * 0.3).toFixed(1) + 'px)';
+      });
+      btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
+    });
+  }
 });

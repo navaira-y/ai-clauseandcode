@@ -1419,8 +1419,19 @@ section { padding: 92px 0; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  * { transition: none !important; }
-  h1:hover, h2:hover, h3:hover { animation: none; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  /* show everything statically — no entrance/reveal motion */
+  .has-js .reveal,
+  .has-js .hero-kicker,
+  .has-js .hero-copy h1,
+  .has-js .hero-copy .lede,
+  .has-js .hero-ctas,
+  .has-js .hero-strip,
+  .has-js .hero-video-shell,
+  .has-js .flow-row {
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
 
 /* =========================================================
@@ -1483,4 +1494,168 @@ section { padding: 92px 0; }
     left: 0;
     transform: none;
   }
+}
+
+/* =========================================================
+   Motion & interaction layer (progressive enhancement)
+   Everything here is gated on .has-js so no-JS users see a
+   fully static, fully visible page.
+   ========================================================= */
+
+/* Scroll progress bar */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  transform: scaleX(0);
+  transform-origin: left;
+  background: linear-gradient(90deg, var(--blue), var(--gold));
+  z-index: 300;
+  pointer-events: none;
+}
+
+/* Hero entrance — transition based, revealed once .loaded is set */
+.has-js .hero-kicker,
+.has-js .hero-copy h1,
+.has-js .hero-copy .lede,
+.has-js .hero-ctas,
+.has-js .hero-strip,
+.has-js .hero-video-shell {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity .9s cubic-bezier(.22, .61, .36, 1), transform .9s cubic-bezier(.22, .61, .36, 1);
+}
+.has-js .hero-video-shell { transform: translateY(20px) scale(.98); }
+.has-js .hero-kicker { transition-delay: .05s; }
+.has-js .hero-copy h1 { transition-delay: .13s; }
+.has-js .hero-copy .lede { transition-delay: .22s; }
+.has-js .hero-ctas { transition-delay: .32s; }
+.has-js .hero-strip { transition-delay: .44s; }
+.has-js .hero-video-shell { transition-delay: .18s; }
+.has-js.loaded .hero-kicker,
+.has-js.loaded .hero-copy h1,
+.has-js.loaded .hero-copy .lede,
+.has-js.loaded .hero-ctas,
+.has-js.loaded .hero-strip,
+.has-js.loaded .hero-video-shell {
+  opacity: 1;
+  transform: none;
+}
+
+/* Scroll reveal */
+.has-js .reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity .7s cubic-bezier(.22, .61, .36, 1), transform .7s cubic-bezier(.22, .61, .36, 1);
+}
+.has-js .reveal.whyus-then { transform: translateX(-32px); }
+.has-js .reveal.whyus-now { transform: translateX(32px); }
+.has-js .reveal.is-in { opacity: 1; transform: none; }
+
+/* Card hover elevation */
+.island-card { transition: box-shadow .3s ease; }
+.install-card:hover,
+.price-card:hover,
+.channel-tile:hover,
+.faq-item:hover,
+.contact-option:hover {
+  box-shadow: 0 34px 70px rgba(44, 78, 108, 0.20);
+}
+
+/* Button shine sweep */
+.pill-btn { position: relative; overflow: hidden; }
+.pill-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -85%;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+  transform: skewX(-18deg);
+  transition: left .6s ease;
+  pointer-events: none;
+}
+.pill-btn:hover::after { left: 150%; }
+
+/* Hero aurora drift */
+.hero-card::after {
+  content: "";
+  position: absolute;
+  inset: -25%;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(38% 42% at 22% 30%, rgba(112, 197, 230, 0.22), transparent 60%),
+    radial-gradient(36% 40% at 82% 20%, rgba(227, 176, 55, 0.18), transparent 60%);
+  animation: auroraDrift 22s ease-in-out infinite alternate;
+}
+@keyframes auroraDrift {
+  from { transform: translate3d(-2%, 0, 0) rotate(0deg) scale(1); }
+  to   { transform: translate3d(3%, -3%, 0) rotate(8deg) scale(1.12); }
+}
+
+/* Connected flow (04) — rows slide in and connect */
+.flow-row { position: relative; }
+.has-js .flow-row {
+  opacity: 0;
+  transform: translateX(-14px);
+  transition: opacity .5s ease, transform .5s ease;
+}
+.has-js .flow-rows.is-in .flow-row { opacity: 1; transform: none; }
+.has-js .flow-rows.is-in .flow-row:nth-child(1) { transition-delay: .10s; }
+.has-js .flow-rows.is-in .flow-row:nth-child(2) { transition-delay: .28s; }
+.has-js .flow-rows.is-in .flow-row:nth-child(3) { transition-delay: .46s; }
+.has-js .flow-row:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 34px;
+  bottom: -13px;
+  width: 2px;
+  height: 13px;
+  background: linear-gradient(180deg, var(--gold), rgba(227, 176, 55, 0.2));
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform .35s ease;
+}
+.has-js .flow-rows.is-in .flow-row:nth-child(1)::after { transition-delay: .30s; }
+.has-js .flow-rows.is-in .flow-row:nth-child(2)::after { transition-delay: .48s; }
+.has-js .flow-rows.is-in .flow-row:not(:last-child)::after { transform: scaleY(1); }
+
+/* Spotlight that follows the cursor on the dark panels */
+.price-card,
+.whyus-now { position: relative; overflow: hidden; }
+.price-card > *,
+.whyus-now > * { position: relative; z-index: 1; }
+.price-card::before,
+.whyus-now::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.14), transparent 55%);
+  opacity: 0;
+  transition: opacity .35s ease;
+  pointer-events: none;
+}
+.price-card:hover::before,
+.whyus-now:hover::before { opacity: 1; }
+
+/* Nav condenses on scroll */
+.site-nav .inner { transition: min-height .3s ease, background .3s ease, box-shadow .3s ease; }
+.site-nav .brand-badge img { transition: height .3s ease; }
+.site-nav.scrolled .inner {
+  min-height: 60px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 12px 30px rgba(20, 58, 82, 0.14);
+}
+.site-nav.scrolled .brand-badge img { height: 32px; }
+
+/* FAQ answer reveal */
+.faq-item[open] .faq-answer { animation: faqReveal .35s ease; }
+@keyframes faqReveal {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: none; }
 }
