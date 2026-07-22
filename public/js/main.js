@@ -138,6 +138,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const canHover = window.matchMedia('(hover: hover)').matches;
 
+  // Expand / collapse (progressive disclosure) for install cards + flow steps
+  document.querySelectorAll('.exp-head').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const exp = btn.closest('.exp');
+      if (!exp) return;
+      const open = exp.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
   // Hero entrance (.loaded) is flipped by the inline head script so it works
   // even if this file fails to load.
 

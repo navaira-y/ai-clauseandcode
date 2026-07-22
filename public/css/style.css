@@ -650,6 +650,95 @@ section { padding: 92px 0; }
   color: var(--ink-faint);
 }
 
+/* Expandable install cards (progressive disclosure) */
+.install-content { min-width: 0; }
+.install-title-h { margin: 0; }
+.install-title-static {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.exp-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  color: inherit;
+}
+.exp-head-text { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.install-title-text {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--ink);
+}
+.install-teaser {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+.exp-icon {
+  position: relative;
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(18, 49, 74, 0.2);
+  transition: border-color .2s ease;
+}
+.exp-icon::before,
+.exp-icon::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--blue);
+  transform: translate(-50%, -50%);
+}
+.exp-icon::after { transform: translate(-50%, -50%) rotate(90deg); transition: transform .3s ease; }
+.exp.open .exp-icon::after { transform: translate(-50%, -50%) rotate(0deg); }
+.exp-head:hover .exp-icon { border-color: var(--blue); }
+
+.exp-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows .35s ease;
+}
+.exp.open .exp-panel { grid-template-rows: 1fr; }
+.exp-inner { overflow: hidden; }
+.exp-inner > :first-child { margin-top: 14px; }
+
+/* connected-flow steps */
+.flow-steps { margin-top: 16px; display: flex; flex-direction: column; gap: 10px; }
+.flow-step {
+  border: 1px solid rgba(45, 109, 139, 0.12);
+  border-radius: 14px;
+  background: rgba(237, 247, 252, 0.55);
+  padding: 0 16px;
+}
+.flow-step .exp-head { padding: 14px 0; }
+.flow-step-label {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blue-deep);
+}
+.flow-step .exp-inner > p { margin: 0 0 14px; font-size: 14.5px; line-height: 1.6; color: var(--ink-soft); }
+
 /* timeline */
 .timeline-section {
   padding: 44px 16px;
