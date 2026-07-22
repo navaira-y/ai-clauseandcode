@@ -1382,9 +1382,9 @@ section { padding: 92px 0; }
   .timeline-tags { grid-template-columns: 1fr; }
   .whyus-title { font-size: clamp(26px, 8vw, 40px); }
   .cta-card { padding: 40px 22px; }
-  .pill-btn,
-  .pill-btn.header-btn,
-  .pill-btn.ghost-dark { width: 100%; }
+  .hero-ctas .pill-btn,
+  .cta-ctas .pill-btn,
+  .price-card .pill-btn { width: 100%; }
   .hero-ctas,
   .cta-ctas { flex-direction: column; align-items: stretch; }
   .contact-option { padding: 22px; }
