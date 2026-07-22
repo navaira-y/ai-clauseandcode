@@ -9,12 +9,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=12">
+<link rel="stylesheet" href="/css/style.css?v=13">
 <style>
   .book-call-page { padding: 140px 0 92px; }
   .book-call-shell { max-width: var(--wrap); margin: 0 auto; padding: 0 16px; }
   .book-call-embed { width: 100%; height: 780px; border: none; border-radius: 24px; overflow: hidden; }
   .book-call-embed-wrap.island-card { padding: 0; overflow: hidden; }
+  .book-call-langs { display: flex; gap: 8px; margin-bottom: 16px; }
   @media (max-width: 560px) {
     .book-call-page { padding: 110px 0 60px; }
     .book-call-embed { height: 900px; }
@@ -27,14 +28,7 @@
       <a class="brand brand-badge" href="/" aria-label="Clause & Code home">
         <img src="/assets/logo-full.png" alt="Clause &amp; Code">
       </a>
-      <nav class="nav-links">
-        <a class="nav-item" href="/#install">What we install</a>
-        <a class="nav-item" href="/#invest">Investment</a>
-        <a class="pill-btn header-btn" href="/contact/">Send a message →</a>
-      </nav>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-        <span></span><span></span>
-      </button>
+      <a class="pill-btn header-btn" href="/contact/">Send a message →</a>
     </div>
   </header>
 
@@ -46,8 +40,14 @@
         <p style="margin: 0; color: var(--ink-faint);">Pick a slot below and you're set, no forms, no back-and-forth.</p>
       </section>
 
+      <div class="book-call-langs">
+        <button type="button" class="cal-lang is-active" data-cal-lang="en">English</button>
+        <button type="button" class="cal-lang" data-cal-lang="fr">Français</button>
+      </div>
+
       <div class="book-call-embed-wrap island-card">
         <iframe
+          id="bookCallFrame"
           class="book-call-embed"
           src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1N0hqLZzUhGglp7uledSaSn9poeD5KJ6XHDVAieU_MRovEV6Uv0-qJ_p8p5BzOTENFBkYS66HZ?gv=true"
           title="Book an intro call with Clause & Code">
@@ -56,6 +56,23 @@
     </div>
   </main>
 
-  <script src="/js/main.js?v=12"></script>
+  <script>
+    (function () {
+      var urls = {
+        en: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1N0hqLZzUhGglp7uledSaSn9poeD5KJ6XHDVAieU_MRovEV6Uv0-qJ_p8p5BzOTENFBkYS66HZ?gv=true',
+        fr: 'https://calendly.com/cmannoubi/30-min-consulting?back=1'
+      };
+      var frame = document.getElementById('bookCallFrame');
+      document.querySelectorAll('[data-cal-lang]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          frame.src = urls[b.dataset.calLang];
+          document.querySelectorAll('[data-cal-lang]').forEach(function (x) {
+            x.classList.toggle('is-active', x === b);
+          });
+        });
+      });
+    })();
+  </script>
+  <script src="/js/main.js?v=13"></script>
 </body>
 </html>

@@ -15,8 +15,11 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ---------- Calendar popup ---------- */
-  // The Google Calendar appointment schedule (same one used on /book-call/).
-  const CAL_URL = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1N0hqLZzUhGglp7uledSaSn9poeD5KJ6XHDVAieU_MRovEV6Uv0-qJ_p8p5BzOTENFBkYS66HZ?gv=true';
+  // Two booking calendars: English (Google) and French (Calendly).
+  const CAL_URLS = {
+    en: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1N0hqLZzUhGglp7uledSaSn9poeD5KJ6XHDVAieU_MRovEV6Uv0-qJ_p8p5BzOTENFBkYS66HZ?gv=true',
+    fr: 'https://calendly.com/cmannoubi/30-min-consulting?back=1',
+  };
   const bookTriggers = document.querySelectorAll('[data-book]');
 
   if (bookTriggers.length) {
@@ -28,23 +31,39 @@ document.addEventListener('DOMContentLoaded', () => {
       <div class="cal-modal-backdrop" data-cal-close></div>
       <div class="cal-modal-dialog" role="dialog" aria-modal="true" aria-label="Book an intro call">
         <button class="cal-modal-close" type="button" aria-label="Close" data-cal-close>&times;</button>
+        <div class="cal-modal-langs" role="tablist" aria-label="Booking language">
+          <button type="button" class="cal-lang is-active" data-lang="en" aria-selected="true">English</button>
+          <button type="button" class="cal-lang" data-lang="fr" aria-selected="false">Français</button>
+        </div>
         <div class="cal-modal-body"></div>
       </div>`;
     document.body.appendChild(overlay);
 
     const body = overlay.querySelector('.cal-modal-body');
-    let loaded = false;
+    const langBtns = overlay.querySelectorAll('.cal-lang');
+    let currentLang = null;
     let lastFocused = null;
 
+    function showCalendar(lang) {
+      if (lang === currentLang) return;
+      currentLang = lang;
+      body.innerHTML = '';
+      const frame = document.createElement('iframe');
+      frame.src = CAL_URLS[lang];
+      frame.title = lang === 'fr' ? 'Réserver un appel avec Clause & Code' : 'Book an intro call with Clause & Code';
+      frame.loading = 'eager';
+      body.appendChild(frame);
+      langBtns.forEach((b) => {
+        const active = b.dataset.lang === lang;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+    }
+
+    langBtns.forEach((b) => b.addEventListener('click', () => showCalendar(b.dataset.lang)));
+
     function openModal() {
-      if (!loaded) {
-        const frame = document.createElement('iframe');
-        frame.src = CAL_URL;
-        frame.title = 'Book an intro call with Clause & Code';
-        frame.loading = 'eager';
-        body.appendChild(frame);
-        loaded = true;
-      }
+      if (!currentLang) showCalendar('en');
       lastFocused = document.activeElement;
       overlay.classList.add('open');
       overlay.setAttribute('aria-hidden', 'false');
