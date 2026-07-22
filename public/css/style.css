@@ -278,12 +278,12 @@ section { padding: 92px 0; }
 
 .hero-kicker {
   display: inline-block;
-  font-size: clamp(20px, 2.1vw, 28px);
-  line-height: 1.2;
+  font-size: clamp(15px, 1.5vw, 18px);
+  line-height: 1.35;
   font-weight: 700;
   color: var(--blue);
-  margin-bottom: 22px;
-  max-width: 18ch;
+  margin-bottom: 18px;
+  max-width: 22ch;
 }
 
 .hero-copy h1,
@@ -302,8 +302,10 @@ section { padding: 92px 0; }
 }
 
 .hero-copy h1 {
-  max-width: 11ch;
-  margin-bottom: 22px;
+  font-size: clamp(34px, 3.4vw, 52px);
+  line-height: 1.05;
+  max-width: 15ch;
+  margin-bottom: 24px;
 }
 
 .hero-copy p.lede {
@@ -335,13 +337,34 @@ section { padding: 92px 0; }
 
 .hero-video-shell {
   position: relative;
-  height: min(72%, 620px);
+  z-index: 1;
+  height: min(74%, 620px);
   aspect-ratio: 0.566 / 1;
   overflow: hidden;
-  border-radius: 40px;
-  border: 8px solid rgba(255, 255, 255, 0.82);
+  border-radius: 34px;
+  /* crisp defined edge so the white video card doesn't dissolve into the
+     near-white hero background */
+  border: 1px solid rgba(18, 49, 74, 0.14);
   background: #0e1620;
-  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.4), 0 30px 70px rgba(44, 78, 108, 0.16);
+  box-shadow:
+    0 26px 60px rgba(13, 24, 34, 0.28),
+    0 6px 16px rgba(13, 24, 34, 0.12);
+}
+
+/* tinted "stage" behind the card — gives the white video something to sit
+   against and anchors the right side of the hero */
+.hero-visual::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-4deg);
+  width: min(78%, 380px);
+  height: min(86%, 600px);
+  border-radius: 46px;
+  background: linear-gradient(155deg, rgba(45, 109, 139, 0.20), rgba(112, 197, 230, 0.12) 52%, rgba(227, 176, 55, 0.16));
+  z-index: 0;
+  pointer-events: none;
 }
 
 .install-demo-phone {
@@ -352,7 +375,6 @@ section { padding: 92px 0; }
   box-shadow: 0 22px 48px rgba(13, 24, 34, 0.22), inset 0 0 0 6px rgba(255,255,255,0.18);
 }
 
-.hero-video-shell::before,
 .install-demo-phone::before {
   content: "";
   position: absolute;
@@ -1347,4 +1369,78 @@ section { padding: 92px 0; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
+}
+
+/* =========================================================
+   Nav logo legibility — sit the wordmark on a light badge so
+   the blue/gold logo reads against the teal nav pill.
+   ========================================================= */
+.site-nav .brand-badge {
+  background: #ffffff;
+  padding: 7px 14px;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(20, 58, 82, 0.14);
+}
+.site-nav .brand-badge img { height: 34px; }
+
+/* =========================================================
+   Calendar popup (Google appointment schedule in a modal).
+   Buttons keep their own styles; this only renders the popup.
+   ========================================================= */
+.cal-modal { position: fixed; inset: 0; z-index: 200; display: none; }
+.cal-modal.open { display: block; }
+
+.cal-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(9, 24, 36, 0.55);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.cal-modal-dialog {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(760px, 94vw);
+  height: min(760px, 90vh);
+  background: #fff;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 40px 90px rgba(9, 24, 36, 0.35);
+  display: flex;
+  flex-direction: column;
+}
+
+.cal-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--ink);
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(9, 24, 36, 0.18);
+}
+.cal-modal-close:hover { background: #fff; }
+
+.cal-modal-body { flex: 1; min-height: 0; }
+.cal-modal-body iframe { width: 100%; height: 100%; border: none; display: block; }
+
+@media (max-width: 560px) {
+  .cal-modal-dialog {
+    width: 100vw;
+    height: 100vh;
+    border-radius: 0;
+    top: 0;
+    left: 0;
+    transform: none;
+  }
 }
