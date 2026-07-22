@@ -8,9 +8,10 @@
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('has-js');requestAnimationFrame(function(){requestAnimationFrame(function(){document.documentElement.classList.add('loaded');});});</script>
-<link rel="stylesheet" href="/css/style.css?v=15">
+<link rel="stylesheet" href="/css/style.css?v=16">
+<script src="/js/i18n.js?v=16"></script>
 </head>
 <body>
 
@@ -19,7 +20,14 @@
       <a class="brand brand-badge" href="/" aria-label="Clause & Code home">
         <img src="/assets/logo-full.png" alt="Clause &amp; Code">
       </a>
-      <a class="pill-btn header-btn" href="/book-call/" data-book>Start now →</a>
+      <div class="nav-right">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-opt is-active" data-lang="en">EN</button>
+          <button type="button" class="lang-opt" data-lang="ar">ع</button>
+          <button type="button" class="lang-opt" data-lang="fr">FR</button>
+        </div>
+        <a class="pill-btn header-btn" href="/book-call/" data-book data-i18n="nav.start">Start now →</a>
+      </div>
     </div>
   </header>
 
@@ -27,12 +35,12 @@
     <section class="hero-section">
       <div class="hero-card island-card">
         <div class="hero-copy">
-          <span class="hero-kicker">Built for how people find businesses in 2026.</span>
-          <h1>The AI ecosystem for people great at what they do.</h1>
-          <p class="lede">Your complete client system: landing page, AI assistants, and booking, <strong>connected together and working as one to grow your reach.</strong> For coaches, consultants, aesthetic clinics, and professional firms.</p>
+          <span class="hero-kicker" data-i18n="hero.kicker">Built for how people find businesses in 2026.</span>
+          <h1 data-i18n="hero.h1">The AI ecosystem for people great at what they do.</h1>
+          <p class="lede" data-i18n-html="hero.lede">Your complete client system: landing page, AI assistants, and booking, <strong>connected together and working as one to grow your reach.</strong> For coaches, consultants, aesthetic clinics, and professional firms.</p>
           <div class="hero-ctas">
-            <a href="/book-call/" class="pill-btn" data-book>Ready to start →</a>
-            <a href="#install" class="text-link">See what we're talking about</a>
+            <a href="/book-call/" class="pill-btn" data-book data-i18n="hero.cta1">Ready to start →</a>
+            <a href="#install" class="text-link" data-i18n="hero.cta2">See what we're talking about</a>
           </div>
         </div>
         <div class="hero-visual">
@@ -48,17 +56,17 @@
     <section id="problem">
       <div class="wrap problem-grid">
         <div>
-          <span class="eyebrow">01 The problem you already know</span>
-          <h2>You don't have a marketing problem. You have a <span class="hl">discovery</span> and <span class="hl">capture</span> problem.</h2>
+          <span class="eyebrow" data-i18n="prob.eyebrow">01 The problem you already know</span>
+          <h2 data-i18n-html="prob.h2">You don't have a marketing problem. You have a <span class="hl">discovery</span> and <span class="hl">capture</span> problem.</h2>
         </div>
         <div class="problem-copy">
-          <p>People don't find businesses the old way anymore. If your business isn't <em style="font-style:normal;font-weight:700;color:#142130;">present where they look</em>, you're never even in the running.</p>
-          <p class="stress">And right now, <mark>most of that attention dies</mark>: unanswered messages, forgotten follow-ups, enquiries buried in your inbox while you're busy doing the work.</p>
+          <p data-i18n-html="prob.p1">People don't find businesses the old way anymore. If your business isn't <em style="font-style:normal;font-weight:700;color:#142130;">present where they look</em>, you're never even in the running.</p>
+          <p class="stress" data-i18n-html="prob.p2">And right now, <mark>most of that attention dies</mark>: unanswered messages, forgotten follow-ups, enquiries buried in your inbox while you're busy doing the work.</p>
           <div class="tag-row">
-            <span class="tag">Invisible on ChatGPT</span>
-            <span class="tag">Missed in AI search</span>
-            <span class="tag">Unanswered DMs</span>
-            <span class="tag">Lost bookings</span>
+            <span class="tag" data-i18n="prob.t1">Invisible on ChatGPT</span>
+            <span class="tag" data-i18n="prob.t2">Missed in AI search</span>
+            <span class="tag" data-i18n="prob.t3">Unanswered DMs</span>
+            <span class="tag" data-i18n="prob.t4">Lost bookings</span>
           </div>
         </div>
       </div>
@@ -67,9 +75,9 @@
     <section id="install" class="install-section">
       <div class="wrap">
         <div class="section-head">
-          <span class="eyebrow">02 What we install</span>
-          <h2>One connected system, built around how people find and contact businesses from 2026 onwards.</h2>
-          <p>This is your <strong>Step 1</strong> to be ready for everything that's changing.</p>
+          <span class="eyebrow" data-i18n="inst.eyebrow">02 What we install</span>
+          <h2 data-i18n="inst.h2">One connected system, built around how people find and contact businesses from 2026 onwards.</h2>
+          <p data-i18n-html="inst.step">This is your <strong>Step 1</strong> to be ready for everything that's changing.</p>
         </div>
 
         <div class="install-list">
@@ -78,13 +86,13 @@
             <div class="install-content exp">
               <h3 class="install-title-h"><button class="exp-head" aria-expanded="false">
                 <span class="exp-head-text">
-                  <span class="install-title-text">Your landing page</span>
-                  <span class="install-teaser">Built to be found by AI, not just Google.</span>
+                  <span class="install-title-text" data-i18n="c1.title">Your landing page</span>
+                  <span class="install-teaser" data-i18n="c1.teaser">Built to be found by AI, not just Google.</span>
                 </span>
                 <span class="exp-icon" aria-hidden="true"></span>
               </button></h3>
               <div class="exp-panel"><div class="exp-inner">
-                <p>Written the way AI engines read: structured content and FAQs, so when someone asks ChatGPT or Google about what you do, your business is built to be found.</p>
+                <p data-i18n="c1.detail">Written the way AI engines read: structured content and FAQs, so when someone asks ChatGPT or Google about what you do, your business is built to be found.</p>
               </div></div>
             </div>
           </div>
@@ -94,28 +102,28 @@
             <div class="install-content exp">
               <h3 class="install-title-h"><button class="exp-head" aria-expanded="false">
                 <span class="exp-head-text">
-                  <span class="install-title-text">Your AI, everywhere your clients already are</span>
-                  <span class="install-teaser">You, inside ChatGPT, Gemini and Instagram.</span>
+                  <span class="install-title-text" data-i18n="c2.title">Your AI, everywhere your clients already are</span>
+                  <span class="install-teaser" data-i18n="c2.teaser">You, inside ChatGPT, Gemini and Instagram.</span>
                 </span>
                 <span class="exp-icon" aria-hidden="true"></span>
               </button></h3>
               <div class="exp-panel"><div class="exp-inner">
-                <p>Millions of people now ask ChatGPT, Gemini, and Instagram before they ever open a website. The only question is whether your business exists there when they look. We put you inside all three, each one linked to your website.</p>
+                <p data-i18n="c2.detail">Millions of people now ask ChatGPT, Gemini, and Instagram before they ever open a website. The only question is whether your business exists there when they look. We put you inside all three, each one linked to your website.</p>
                 <div class="channel-grid">
                   <div class="channel-tile">
                     <div class="ch-label">CHATGPT</div>
-                    <div class="ch-title">Your custom GPT</div>
-                    <p>Trained on your expertise, answering in your voice around the clock, with a private prompt pack that also writes your content.</p>
+                    <div class="ch-title" data-i18n="ch1.title">Your custom GPT</div>
+                    <p data-i18n="ch1.p">Trained on your expertise, answering in your voice around the clock, with a private prompt pack that also writes your content.</p>
                   </div>
                   <div class="channel-tile">
                     <div class="ch-label">GEMINI</div>
-                    <div class="ch-title">Your Gem</div>
-                    <p>The same trained assistant for the Gemini world, so whichever AI your audience uses, they find you.</p>
+                    <div class="ch-title" data-i18n="ch2.title">Your Gem</div>
+                    <p data-i18n="ch2.p">The same trained assistant for the Gemini world, so whichever AI your audience uses, they find you.</p>
                   </div>
                   <div class="channel-tile">
                     <div class="ch-label">INSTAGRAM</div>
-                    <div class="ch-title">Meta AI in your DMs</div>
-                    <p>Follower questions answered instantly, in your voice, while you sleep.</p>
+                    <div class="ch-title" data-i18n="ch3.title">Meta AI in your DMs</div>
+                    <p data-i18n="ch3.p">Follower questions answered instantly, in your voice, while you sleep.</p>
                   </div>
                 </div>
               </div></div>
@@ -127,13 +135,13 @@
             <div class="install-content exp">
               <h3 class="install-title-h"><button class="exp-head" aria-expanded="false">
                 <span class="exp-head-text">
-                  <span class="install-title-text">Booking, connected</span>
-                  <span class="install-teaser">Calendar or form, with automatic reminders.</span>
+                  <span class="install-title-text" data-i18n="c3.title">Booking, connected</span>
+                  <span class="install-teaser" data-i18n="c3.teaser">Calendar or form, with automatic reminders.</span>
                 </span>
                 <span class="exp-icon" aria-hidden="true"></span>
               </button></h3>
               <div class="exp-panel"><div class="exp-inner">
-                <p>Calendar-based or form-based, whichever fits how you work, with automatic reminders (payment link optional). No more no-shows, no lost bookings.</p>
+                <p data-i18n="c3.detail">Calendar-based or form-based, whichever fits how you work, with automatic reminders (payment link optional). No more no-shows, no lost bookings.</p>
               </div></div>
             </div>
           </div>
@@ -141,34 +149,34 @@
           <div class="install-card island-card">
             <div class="install-num">04</div>
             <div class="install-content">
-              <h3 class="install-title-static">The connected flow</h3>
-              <p class="install-teaser">Every touchpoint routes people back to you, automatically.</p>
+              <h3 class="install-title-static" data-i18n="fl.title">The connected flow</h3>
+              <p class="install-teaser" data-i18n="fl.teaser">Every touchpoint routes people back to you, automatically.</p>
               <div class="flow-steps">
                 <div class="flow-step exp">
                   <button class="exp-head" aria-expanded="false">
-                    <span class="flow-step-label">Comments</span>
+                    <span class="flow-step-label" data-i18n="fl.c.label">Comments</span>
                     <span class="exp-icon" aria-hidden="true"></span>
                   </button>
                   <div class="exp-panel"><div class="exp-inner">
-                    <p>Someone comments on your post? They're automatically sent your link, straight to the page where everything connects.</p>
+                    <p data-i18n="fl.c.p">Someone comments on your post? They're automatically sent your link, straight to the page where everything connects.</p>
                   </div></div>
                 </div>
                 <div class="flow-step exp">
                   <button class="exp-head" aria-expanded="false">
-                    <span class="flow-step-label">Assistants</span>
+                    <span class="flow-step-label" data-i18n="fl.a.label">Assistants</span>
                     <span class="exp-icon" aria-hidden="true"></span>
                   </button>
                   <div class="exp-panel"><div class="exp-inner">
-                    <p>Someone finds you through ChatGPT, Gemini, or your Instagram DMs? The assistant that meets them there guides them to your booking page or contact form.</p>
+                    <p data-i18n="fl.a.p">Someone finds you through ChatGPT, Gemini, or your Instagram DMs? The assistant that meets them there guides them to your booking page or contact form.</p>
                   </div></div>
                 </div>
                 <div class="flow-step exp">
                   <button class="exp-head" aria-expanded="false">
-                    <span class="flow-step-label">Booking</span>
+                    <span class="flow-step-label" data-i18n="fl.b.label">Booking</span>
                     <span class="exp-icon" aria-hidden="true"></span>
                   </button>
                   <div class="exp-panel"><div class="exp-inner">
-                    <p>Whichever path they took, they land on one place to book or reach you, and it's already connected to your calendar.</p>
+                    <p data-i18n="fl.b.p">Whichever path they took, they land on one place to book or reach you, and it's already connected to your calendar.</p>
                   </div></div>
                 </div>
               </div>
@@ -180,18 +188,18 @@
             <div class="install-content exp">
               <h3 class="install-title-h"><button class="exp-head" aria-expanded="false">
                 <span class="exp-head-text">
-                  <span class="install-title-text">Full handover</span>
-                  <span class="install-teaser">Training, how-to videos, and you own everything.</span>
+                  <span class="install-title-text" data-i18n="c5.title">Full handover</span>
+                  <span class="install-teaser" data-i18n="c5.teaser">Training, how-to videos, and you own everything.</span>
                 </span>
                 <span class="exp-icon" aria-hidden="true"></span>
               </button></h3>
               <div class="exp-panel"><div class="exp-inner">
-                <p>A training call, short how-to videos, and support. You own everything.</p>
+                <p data-i18n="c5.detail">A training call, short how-to videos, and support. You own everything.</p>
               </div></div>
             </div>
           </div>
 
-          <p class="install-note">Adapted for aesthetic clinics, professional practices, design studios, and firms. <span class="hl">Same system, fitted to your industry.</span></p>
+          <p class="install-note" data-i18n-html="inst.note">Adapted for aesthetic clinics, professional practices, design studios, and firms. <span class="hl">Same system, fitted to your industry.</span></p>
         </div>
       </div>
     </section>
@@ -199,21 +207,21 @@
     <section class="timeline-section">
       <div class="timeline-card island-card">
         <div>
-          <span class="eyebrow">03 Timeline</span>
-          <h2>Live in 5 working days from the day we receive your data.</h2>
+          <span class="eyebrow" data-i18n="tl.eyebrow">03 Timeline</span>
+          <h2 data-i18n="tl.h2">Live in 5 working days from the day we receive your data.</h2>
         </div>
         <div class="timeline-panel">
-          <p>We send you one guided intake so we can build the page <em>and</em> train your AI in your voice. Your delay is never our delay:</p>
+          <p data-i18n-html="tl.p">We send you one guided intake so we can build the page <em>and</em> train your AI in your voice. Your delay is never our delay:</p>
           <div class="timeline-tags">
-            <span>Bio &amp; credentials</span>
-            <span>Brand assets (logo, photos, colours)</span>
-            <span>Services, offers &amp; pricing</span>
-            <span>Your expertise &amp; methodology</span>
-            <span>Content &amp; writing samples (for your voice)</span>
-            <span>Common client questions &amp; FAQs</span>
-            <span>Testimonials &amp; case studies</span>
-            <span>Booking preferences &amp; availability</span>
-            <span>Contact details &amp; social links</span>
+            <span data-i18n="tl.t1">Bio &amp; credentials</span>
+            <span data-i18n="tl.t2">Brand assets (logo, photos, colours)</span>
+            <span data-i18n="tl.t3">Services, offers &amp; pricing</span>
+            <span data-i18n="tl.t4">Your expertise &amp; methodology</span>
+            <span data-i18n="tl.t5">Content &amp; writing samples (for your voice)</span>
+            <span data-i18n="tl.t6">Common client questions &amp; FAQs</span>
+            <span data-i18n="tl.t7">Testimonials &amp; case studies</span>
+            <span data-i18n="tl.t8">Booking preferences &amp; availability</span>
+            <span data-i18n="tl.t9">Contact details &amp; social links</span>
           </div>
         </div>
       </div>
@@ -221,17 +229,17 @@
 
     <section class="whyus-section">
       <div class="whyus-card island-card">
-        <span class="eyebrow">04 Why us</span>
-        <h2 class="whyus-title">We're not web freelancers.</h2>
-        <p class="whyus-lead">We've spent years embedded inside businesses building their operational and AI systems, <span class="hl">complex ones.</span> This package is that experience, productized into one installation.</p>
+        <span class="eyebrow" data-i18n="w.eyebrow">04 Why us</span>
+        <h2 class="whyus-title" data-i18n="w.title">We're not web freelancers.</h2>
+        <p class="whyus-lead" data-i18n-html="w.lead">We've spent years embedded inside businesses building their operational and AI systems, <span class="hl">complex ones.</span> This package is that experience, productized into one installation.</p>
         <div class="whyus-compare">
           <div class="whyus-panel whyus-then">
-            <span class="whyus-label">Everyone else</span>
-            <p>Still optimizing for <span class="strike">Google 2015.</span></p>
+            <span class="whyus-label" data-i18n="w.then.label">Everyone else</span>
+            <p data-i18n-html="w.then.p">Still optimizing for <span class="strike">Google 2015.</span></p>
           </div>
           <div class="whyus-panel whyus-now">
-            <span class="whyus-label">The ones who get ahead</span>
-            <p>Optimizing for how people find businesses <span class="hl">in 2026 and onwards.</span></p>
+            <span class="whyus-label" data-i18n="w.now.label">The ones who get ahead</span>
+            <p data-i18n-html="w.now.p">Optimizing for how people find businesses <span class="hl">in 2026 and onwards.</span></p>
           </div>
         </div>
       </div>
@@ -240,88 +248,88 @@
     <section id="faq" class="faq-section">
       <div class="wrap">
         <div class="section-head">
-          <span class="eyebrow">05 FAQ</span>
-          <h2>Questions, answered.</h2>
+          <span class="eyebrow" data-i18n="f.eyebrow">05 FAQ</span>
+          <h2 data-i18n="f.h2">Questions, answered.</h2>
         </div>
         <div class="faq-list">
           <details class="faq-item island-card">
-            <summary>What is the AI ecosystem?
+            <summary><span data-i18n="f.q1">What is the AI ecosystem?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </summary>
             <div class="faq-answer">
-              <p>It is a complete client system for coaches, consultants, aesthetic clinics, professional practices and firms, installed in 5 working days. It includes an AI ready landing page, your own AI assistant on ChatGPT, Google Gemini and Instagram, connected booking, and a fully wired flow so people who discover you can contact and book you automatically.</p>
+              <p data-i18n="f.a1">It is a complete client system for coaches, consultants, aesthetic clinics, professional practices and firms, installed in 5 working days. It includes an AI ready landing page, your own AI assistant on ChatGPT, Google Gemini and Instagram, connected booking, and a fully wired flow so people who discover you can contact and book you automatically.</p>
             </div>
           </details>
 
           <details class="faq-item island-card">
-            <summary>Who is the AI ecosystem for?
+            <summary><span data-i18n="f.q2">Who is the AI ecosystem for?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </summary>
             <div class="faq-answer">
-              <p>It is built for coaches, consultants, aesthetic clinics, professional practices and firms. Anyone who gets attention on social media and AI platforms but loses enquiries in their DMs and inbox. If people already find you online, the system fits your business.</p>
+              <p data-i18n="f.a2">It is built for coaches, consultants, aesthetic clinics, professional practices and firms. Anyone who gets attention on social media and AI platforms but loses enquiries in their DMs and inbox. If people already find you online, the system fits your business.</p>
             </div>
           </details>
 
           <details class="faq-item island-card">
-            <summary>What exactly is included?
+            <summary><span data-i18n="f.q3">What exactly is included?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </summary>
             <div class="faq-answer">
-              <p>Five parts: a landing page written the way AI engines read, a custom GPT trained on your expertise, a Gem on Google Gemini, Meta AI answering your Instagram DMs, and booking connected to your calendar or contact form with automatic reminders. Everything is linked together and handed over with a training call, short how to videos and support.</p>
+              <p data-i18n="f.a3">Five parts: a landing page written the way AI engines read, a custom GPT trained on your expertise, a Gem on Google Gemini, Meta AI answering your Instagram DMs, and booking connected to your calendar or contact form with automatic reminders. Everything is linked together and handed over with a training call, short how to videos and support.</p>
             </div>
           </details>
 
           <details class="faq-item island-card">
-            <summary>How long does it take to go live?
+            <summary><span data-i18n="f.q4">How long does it take to go live?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </summary>
             <div class="faq-answer">
-              <p>Five working days from the day we receive your materials. You get one guided intake checklist covering your bio, services, prices, photos and writing samples, so the build never waits on surprises.</p>
+              <p data-i18n="f.a4">Five working days from the day we receive your materials. You get one guided intake checklist covering your bio, services, prices, photos and writing samples, so the build never waits on surprises.</p>
             </div>
           </details>
 
           <details class="faq-item island-card">
-            <summary>How much does it cost?
+            <summary><span data-i18n="f.q5">How much does it cost?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </summary>
             <div class="faq-answer">
-              <p>The launch price is AED 4,589, fixed, with 50% at initiation and 50% before handover. Launch pricing applies while we roll out across our first sectors and goes up once we have launched in them. Additional work beyond the listed scope is quoted separately.</p>
+              <p data-i18n="f.a5">The launch price is AED 4,589, fixed, with 50% at initiation and 50% before handover. Launch pricing applies while we roll out across our first sectors and goes up once we have launched in them. Additional work beyond the listed scope is quoted separately.</p>
             </div>
           </details>
 
           <details class="faq-item island-card">
-            <summary>Do I need any technical skills to use it?
+            <summary><span data-i18n="f.q6">Do I need any technical skills to use it?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </summary>
             <div class="faq-answer">
-              <p>No. We build, connect and test everything, then hand it over with a training call and short how to videos. Day to day, you simply answer the enquiries and take the bookings.</p>
+              <p data-i18n="f.a6">No. We build, connect and test everything, then hand it over with a training call and short how to videos. Day to day, you simply answer the enquiries and take the bookings.</p>
             </div>
           </details>
 
           <details class="faq-item island-card">
-            <summary>Will people find me on ChatGPT and Gemini?
+            <summary><span data-i18n="f.q7">Will people find me on ChatGPT and Gemini?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </summary>
             <div class="faq-answer">
-              <p>Your assistants live on ChatGPT and Gemini as your own shareable AI, and your landing page is structured the way AI engines read content, which is what gives a business the best chance of being surfaced. No provider can guarantee placement inside AI answers, and anyone who promises that is overselling. What we guarantee is that when people reach you on any of these platforms, something built on your expertise responds and routes them to your booking.</p>
+              <p data-i18n="f.a7">Your assistants live on ChatGPT and Gemini as your own shareable AI, and your landing page is structured the way AI engines read content, which is what gives a business the best chance of being surfaced. No provider can guarantee placement inside AI answers, and anyone who promises that is overselling. What we guarantee is that when people reach you on any of these platforms, something built on your expertise responds and routes them to your booking.</p>
             </div>
           </details>
 
           <details class="faq-item island-card">
-            <summary>How does my AI know what to say?
+            <summary><span data-i18n="f.q8">How does my AI know what to say?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </summary>
             <div class="faq-answer">
-              <p>It is built from your own material: your services, methodology, writing samples and the client questions you answer every week. It responds in your voice and directs people to your booking page or contact form, and we test it with you before handover.</p>
+              <p data-i18n="f.a8">It is built from your own material: your services, methodology, writing samples and the client questions you answer every week. It responds in your voice and directs people to your booking page or contact form, and we test it with you before handover.</p>
             </div>
           </details>
 
           <details class="faq-item island-card">
-            <summary>Do I own everything?
+            <summary><span data-i18n="f.q9">Do I own everything?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </summary>
             <div class="faq-answer">
-              <p>Yes. The page, the assistants and the booking setup are yours after handover. You own everything.</p>
+              <p data-i18n="f.a9">Yes. The page, the assistants and the booking setup are yours after handover. You own everything.</p>
             </div>
           </details>
         </div>
@@ -331,11 +339,11 @@
     <section id="contact" class="cta-section">
       <div class="cta-card island-card">
         <div class="cta-copy">
-          <h2>Ready to start? Contact us.</h2>
-          <p>Book a meeting so we can understand your goals, then share your data and we'll take care of the rest.</p>
+          <h2 data-i18n="cta.h2">Ready to start? Contact us.</h2>
+          <p data-i18n="cta.p">Book a meeting so we can understand your goals, then share your data and we'll take care of the rest.</p>
           <div class="cta-ctas">
-            <a href="/book-call/" class="pill-btn" data-book>Book an intro call →</a>
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=support@clauseandcode.com&su=Let%27s%20get%20started&body=Hi%20Clause%20%26%20Code%20team%2C%0A%0A" class="pill-btn ghost-dark" target="_blank" rel="noopener noreferrer">Send a message</a>
+            <a href="/book-call/" class="pill-btn" data-book data-i18n="cta.book">Book an intro call →</a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=support@clauseandcode.com&su=Let%27s%20get%20started&body=Hi%20Clause%20%26%20Code%20team%2C%0A%0A" class="pill-btn ghost-dark" target="_blank" rel="noopener noreferrer" data-i18n="cta.msg">Send a message</a>
           </div>
         </div>
       </div>
@@ -344,12 +352,19 @@
         <a class="footer-brand footer-brand-badge" href="/" aria-label="Clause & Code home">
           <img src="/assets/logo-full.png" alt="Clause &amp; Code">
         </a>
-        <p class="footer-tag">Product of Clause &amp; Code</p>
+        <div class="footer-right">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-opt is-active" data-lang="en">EN</button>
+            <button type="button" class="lang-opt" data-lang="ar">ع</button>
+            <button type="button" class="lang-opt" data-lang="fr">FR</button>
+          </div>
+          <p class="footer-tag" data-i18n="foot.tag">Product of Clause &amp; Code</p>
+        </div>
       </div>
       <div class="site-footer-pad"></div>
     </section>
   </main>
 
-  <script src="/js/main.js?v=15"></script>
+  <script src="/js/main.js?v=16"></script>
 </body>
 </html>
