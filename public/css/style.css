@@ -689,11 +689,13 @@ section { padding: 92px 0; }
 .exp-icon {
   position: relative;
   flex: none;
-  width: 26px;
-  height: 26px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
-  border: 1.5px solid rgba(18, 49, 74, 0.2);
-  transition: border-color .2s ease;
+  background: var(--mint);
+  border: 1px solid rgba(45, 109, 139, 0.22);
+  box-shadow: 0 2px 6px rgba(45, 109, 139, 0.12);
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
 }
 .exp-icon::before,
 .exp-icon::after {
@@ -701,15 +703,19 @@ section { padding: 92px 0; }
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 10px;
-  height: 2px;
+  width: 14px;
+  height: 2.5px;
   border-radius: 2px;
-  background: var(--blue);
+  background: var(--blue-deep);
   transform: translate(-50%, -50%);
 }
 .exp-icon::after { transform: translate(-50%, -50%) rotate(90deg); transition: transform .3s ease; }
 .exp.open .exp-icon::after { transform: translate(-50%, -50%) rotate(0deg); }
-.exp-head:hover .exp-icon { border-color: var(--blue); }
+.exp-head:hover .exp-icon { background: #c7ebf1; border-color: var(--blue); transform: scale(1.08); }
+.exp-head:hover .install-title-text { color: var(--blue-deep); }
+.exp.open .exp-icon { background: var(--blue); border-color: var(--blue); }
+.exp.open .exp-icon::before,
+.exp.open .exp-icon::after { background: #fff; }
 
 .exp-panel {
   display: grid;
@@ -1546,27 +1552,43 @@ section { padding: 92px 0; }
 
 .cal-modal-langs {
   display: flex;
-  gap: 8px;
-  padding: 16px 64px 12px 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  padding: 16px 64px 14px 20px;
   border-bottom: 1px solid rgba(18, 49, 74, 0.08);
+  background: rgba(223, 244, 248, 0.55);
+}
+.cal-langs-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--blue-deep);
+}
+.cal-lang-group {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(18, 49, 74, 0.1);
 }
 .cal-lang {
-  border: 1px solid rgba(18, 49, 74, 0.14);
-  background: #fff;
+  border: none;
+  background: transparent;
   color: var(--ink-soft);
   border-radius: 999px;
-  padding: 7px 16px;
-  font-size: 13px;
+  padding: 9px 20px;
+  font-size: 14px;
   font-weight: 700;
   font-family: var(--sans);
   cursor: pointer;
-  transition: background .2s ease, color .2s ease, border-color .2s ease;
+  transition: background .2s ease, color .2s ease;
 }
-.cal-lang:hover { border-color: rgba(18, 49, 74, 0.3); }
+.cal-lang:hover { color: var(--ink); }
 .cal-lang.is-active {
   background: var(--blue);
   color: #fff;
-  border-color: var(--blue);
+  box-shadow: 0 2px 8px rgba(45, 109, 139, 0.3);
 }
 
 .cal-modal-body { flex: 1; min-height: 0; }

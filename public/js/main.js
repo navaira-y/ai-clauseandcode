@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Two booking calendars: English (Google) and French (Calendly).
   const CAL_URLS = {
     en: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1N0hqLZzUhGglp7uledSaSn9poeD5KJ6XHDVAieU_MRovEV6Uv0-qJ_p8p5BzOTENFBkYS66HZ?gv=true',
-    fr: 'https://calendly.com/cmannoubi/30-min-consulting?back=1',
+    fr: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ2Qexlh5FsGz01x_fCspDZkkrpTLSwbh1gOSS4Z50QtlyxY76CYd94M8ouaxtDgH572ubCqXR2M?gv=true',
   };
   const bookTriggers = document.querySelectorAll('[data-book]');
 
@@ -32,8 +32,11 @@ document.addEventListener('DOMContentLoaded', () => {
       <div class="cal-modal-dialog" role="dialog" aria-modal="true" aria-label="Book an intro call">
         <button class="cal-modal-close" type="button" aria-label="Close" data-cal-close>&times;</button>
         <div class="cal-modal-langs" role="tablist" aria-label="Booking language">
-          <button type="button" class="cal-lang is-active" data-lang="en" aria-selected="true">English</button>
-          <button type="button" class="cal-lang" data-lang="fr" aria-selected="false">Français</button>
+          <span class="cal-langs-label">🌐 Choose your language</span>
+          <div class="cal-lang-group">
+            <button type="button" class="cal-lang is-active" data-lang="en" aria-selected="true">English</button>
+            <button type="button" class="cal-lang" data-lang="fr" aria-selected="false">Français</button>
+          </div>
         </div>
         <div class="cal-modal-body"></div>
       </div>`;
