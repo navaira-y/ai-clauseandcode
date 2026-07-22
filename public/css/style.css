@@ -361,33 +361,15 @@ section { padding: 92px 0; }
 .hero-video-shell {
   position: relative;
   z-index: 1;
-  height: min(74%, 620px);
+  width: min(94%, 420px);
   aspect-ratio: 0.566 / 1;
   overflow: hidden;
   border-radius: 34px;
-  /* crisp defined edge so the white video card doesn't dissolve into the
-     near-white hero background */
   border: 1px solid rgba(18, 49, 74, 0.14);
   background: #0e1620;
   box-shadow:
-    0 26px 60px rgba(13, 24, 34, 0.28),
+    0 26px 60px rgba(13, 24, 34, 0.26),
     0 6px 16px rgba(13, 24, 34, 0.12);
-}
-
-/* tinted "stage" behind the card — gives the white video something to sit
-   against and anchors the right side of the hero */
-.hero-visual::before {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%) rotate(-4deg);
-  width: min(78%, 380px);
-  height: min(86%, 600px);
-  border-radius: 46px;
-  background: linear-gradient(155deg, rgba(45, 109, 139, 0.20), rgba(112, 197, 230, 0.12) 52%, rgba(227, 176, 55, 0.16));
-  z-index: 0;
-  pointer-events: none;
 }
 
 .install-demo-phone {
@@ -1325,15 +1307,7 @@ section { padding: 92px 0; }
   }
 
   .hero-video-shell {
-    height: min(58%, 460px);
-  }
-
-  /* stacked layout: keep the video's stage upright (tilt looked off on mobile) */
-  .hero-visual::before {
-    transform: translate(-50%, -50%);
-    width: min(90%, 360px);
-    height: min(78%, 470px);
-    border-radius: 36px;
+    width: min(82%, 400px);
   }
 
   .problem-copy .stress { font-size: 20px; }
@@ -1401,7 +1375,7 @@ section { padding: 92px 0; }
   .hero-kicker { font-size: 18px; }
   .hero-visual { min-height: 360px; }
   .hero-video-shell {
-    height: min(56%, 400px);
+    width: min(90%, 360px);
   }
   .hero-strip { gap: 10px; padding: 10px 16px 18px; }
   .hero-strip span { font-size: 10px; padding: 8px 12px; }
