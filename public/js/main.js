@@ -119,24 +119,28 @@ document.addEventListener('DOMContentLoaded', () => {
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const canHover = window.matchMedia('(hover: hover)').matches;
 
-  // Hero entrance: flip .loaded on after first paint
-  requestAnimationFrame(() => requestAnimationFrame(() => {
-    document.documentElement.classList.add('loaded');
-  }));
+  // Hero entrance (.loaded) is flipped by the inline head script so it works
+  // even if this file fails to load.
 
   // Scroll progress bar + nav condense
   const bar = document.createElement('div');
   bar.className = 'scroll-progress';
   document.body.appendChild(bar);
   const siteNav = document.getElementById('siteNav');
-  const onScroll = () => {
+  let scrollTicking = false;
+  const updateScroll = () => {
+    scrollTicking = false;
     const h = document.documentElement;
     const max = h.scrollHeight - h.clientHeight;
     bar.style.transform = 'scaleX(' + (max > 0 ? h.scrollTop / max : 0) + ')';
     if (siteNav) siteNav.classList.toggle('scrolled', window.scrollY > 40);
   };
+  const onScroll = () => {
+    if (!scrollTicking) { scrollTicking = true; requestAnimationFrame(updateScroll); }
+  };
   window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  window.addEventListener('resize', onScroll, { passive: true });
+  updateScroll();
 
   // Scroll reveal (+ connected-flow groups)
   const revealEls = Array.from(document.querySelectorAll(

@@ -1548,14 +1548,15 @@ section { padding: 92px 0; }
 .has-js .reveal {
   opacity: 0;
   transform: translateY(26px);
-  transition: opacity .7s cubic-bezier(.22, .61, .36, 1), transform .7s cubic-bezier(.22, .61, .36, 1);
+  transition: opacity .7s cubic-bezier(.22, .61, .36, 1), transform .7s cubic-bezier(.22, .61, .36, 1), box-shadow .3s ease;
 }
 .has-js .reveal.whyus-then { transform: translateX(-32px); }
 .has-js .reveal.whyus-now { transform: translateX(32px); }
 .has-js .reveal.is-in { opacity: 1; transform: none; }
 
 /* Card hover elevation */
-.island-card { transition: box-shadow .3s ease; }
+.island-card,
+.channel-tile { transition: box-shadow .3s ease; }
 .install-card:hover,
 .price-card:hover,
 .channel-tile:hover,
@@ -1579,6 +1580,12 @@ section { padding: 92px 0; }
   pointer-events: none;
 }
 .pill-btn:hover::after { left: 150%; }
+.pill-btn:focus-visible,
+.text-link:focus-visible,
+.nav-item:focus-visible {
+  outline: 3px solid rgba(45, 109, 139, 0.55);
+  outline-offset: 3px;
+}
 
 /* Hero aurora drift */
 .hero-card::after {
