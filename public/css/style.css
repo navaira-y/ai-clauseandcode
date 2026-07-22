@@ -49,6 +49,8 @@ body {
 }
 img, video { max-width: 100%; display: block; }
 a { color: inherit; text-decoration: none; }
+p { text-wrap: pretty; }
+h1, h2, h3 { text-wrap: balance; }
 ::selection { background: rgba(227, 176, 55, 0.32); color: var(--ink); }
 
 main {
@@ -73,20 +75,21 @@ main {
 .eyebrow {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   font-family: var(--mono);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--blue);
 }
 
 .eyebrow::before {
   content: "";
-  width: 22px;
-  height: 1px;
-  background: rgba(45, 109, 139, 0.45);
+  width: 28px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--gold);
 }
 
 .pill-btn {
@@ -183,11 +186,11 @@ section { padding: 92px 0; }
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  background: rgba(44, 108, 138, 0.9);
+  background: rgba(255, 255, 255, 0.82);
   backdrop-filter: blur(22px);
   -webkit-backdrop-filter: blur(22px);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  box-shadow: 0 20px 42px rgba(20, 58, 82, 0.16);
+  border: 1px solid rgba(18, 49, 74, 0.08);
+  box-shadow: 0 10px 30px rgba(20, 58, 82, 0.10);
 }
 
 .brand-badge,
@@ -208,15 +211,15 @@ section { padding: 92px 0; }
 }
 
 .nav-item {
-  color: rgba(255, 255, 255, 0.86);
+  color: var(--ink-soft);
   font-family: var(--mono);
   font-size: 11px;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
-.nav-item:hover { color: #fff; }
+.nav-item:hover { color: var(--ink); }
 
 .nav-toggle {
   display: none;
@@ -232,7 +235,7 @@ section { padding: 92px 0; }
   width: 24px;
   height: 2px;
   margin: 5px auto;
-  background: #fff;
+  background: var(--ink);
   border-radius: 999px;
 }
 
@@ -299,6 +302,7 @@ section { padding: 92px 0; }
   font-weight: 800;
   margin: 0;
   color: var(--ink);
+  text-wrap: balance;
 }
 
 .hero-copy h1 {
@@ -460,12 +464,7 @@ section { padding: 92px 0; }
   margin-top: 16px;
 }
 
-.problem-grid h2 .hl,
-.install-plus .hl,
-.whyus-lead .hl,
-.whyus-side p.new .hl {
-  color: var(--blue);
-}
+.hl { color: var(--blue); }
 
 .problem-copy p {
   margin: 0 0 18px;
@@ -640,41 +639,20 @@ section { padding: 92px 0; }
   font-size: 15px;
 }
 
-.install-plus {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  padding: 24px 28px;
-  border-radius: 28px;
-  background: linear-gradient(180deg, rgba(255,255,255,0.84), rgba(248,250,255,0.84));
-  border: 1px dashed rgba(45, 109, 139, 0.22);
-}
-
-.plus-mark {
-  width: 48px;
-  height: 48px;
-  border-radius: 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(227, 176, 55, 0.18);
-  color: var(--gold-strong);
-  font-size: 26px;
-  font-weight: 800;
-  flex: none;
-}
-
-.install-plus p {
-  margin: 0;
-  font-size: 19px;
-  line-height: 1.55;
-  color: var(--ink-soft);
-  font-weight: 600;
+/* disclaimer note under the install list — not a list item, so no card/box */
+.install-note {
+  margin: 10px auto 0;
+  max-width: 62ch;
+  padding: 0 8px;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink-faint);
 }
 
 /* timeline */
 .timeline-section {
-  padding: 16px;
+  padding: 44px 16px;
 }
 
 .timeline-card {
@@ -713,22 +691,33 @@ section { padding: 92px 0; }
 .timeline-panel p em { font-style: normal; font-weight: 800; color: var(--ink); }
 
 .timeline-tags {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
 }
 
 .timeline-tags span {
-  min-height: 40px;
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  padding: 8px 14px;
-  border-radius: 999px;
-  background: rgba(235, 243, 251, 0.92);
-  border: 1px solid rgba(45, 109, 139, 0.08);
+  gap: 11px;
+  min-height: 48px;
+  padding: 10px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(45, 109, 139, 0.12);
   color: var(--blue-deep);
-  font-size: 13px;
-  font-weight: 700;
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.timeline-tags span::before {
+  content: "";
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--gold);
 }
 
 /* invest */
@@ -740,8 +729,9 @@ section { padding: 92px 0; }
 }
 
 .invest-copy h2 {
-  font-size: clamp(34px, 4vw, 56px);
+  font-size: clamp(30px, 3.1vw, 44px);
   margin: 16px 0 18px;
+  max-width: 16ch;
 }
 
 .invest-copy p {
@@ -841,7 +831,7 @@ section { padding: 92px 0; }
 
 /* why us */
 .whyus-section {
-  padding: 16px;
+  padding: 44px 16px;
 }
 
 .whyus-card {
@@ -857,43 +847,76 @@ section { padding: 92px 0; }
 
 .whyus-card .eyebrow { margin-bottom: 20px; }
 
-.whyus-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  align-items: start;
-}
-
-.whyus-lead {
-  margin: 0;
-  font-size: clamp(22px, 2.3vw, 31px);
-  line-height: 1.45;
-  font-weight: 700;
+.whyus-title {
+  margin: 0 0 16px;
+  max-width: 20ch;
+  font-size: clamp(30px, 3.4vw, 46px);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  font-weight: 800;
   color: var(--ink);
 }
 
-.whyus-side {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
+.whyus-lead {
+  margin: 0 0 36px;
+  max-width: 64ch;
+  font-size: clamp(17px, 1.6vw, 20px);
+  line-height: 1.65;
+  font-weight: 500;
+  color: var(--ink-soft);
 }
 
-.whyus-side p.old {
-  margin: 0;
-  font-size: clamp(21px, 2.2vw, 28px);
-  line-height: 1.45;
-  font-weight: 700;
-  color: var(--ink-faint);
+.whyus-compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: stretch;
 }
+
+.whyus-panel {
+  padding: 26px 28px;
+  border-radius: 24px;
+}
+
+.whyus-then {
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(18, 49, 74, 0.08);
+}
+
+.whyus-now {
+  background: linear-gradient(180deg, rgba(34,95,124,0.97), rgba(16,79,108,0.97));
+  border: 1px solid rgba(255,255,255,0.10);
+  box-shadow: 0 20px 44px rgba(20, 58, 82, 0.18);
+}
+
+.whyus-label {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.whyus-then .whyus-label { color: var(--ink-faint); }
+.whyus-now .whyus-label { color: #ffd873; }
+
+.whyus-panel p {
+  margin: 0;
+  font-size: clamp(19px, 2vw, 25px);
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.whyus-then p { color: var(--ink-faint); }
+.whyus-now p { color: #fff; }
+.whyus-now p .hl { color: #ffd873; }
 
 .strike { text-decoration: line-through; }
 
-.whyus-side p.new {
-  font-size: clamp(34px, 4vw, 58px);
-}
-
 /* faq */
-.faq-section { padding-top: 0; }
+.faq-section { padding: 44px 0 48px; }
 
 .faq-list {
   display: flex;
@@ -961,7 +984,7 @@ section { padding: 92px 0; }
 
 /* cta */
 .cta-section {
-  padding: 16px 16px 44px;
+  padding: 44px 16px 48px;
 }
 
 .cta-card {
@@ -969,11 +992,8 @@ section { padding: 92px 0; }
   max-width: var(--wrap);
   margin: 0 auto;
   border-radius: 48px;
-  padding: 54px;
-  display: grid;
-  grid-template-columns: 1.04fr 0.96fr;
-  gap: 20px;
-  align-items: center;
+  padding: 66px 54px;
+  text-align: center;
   background:
     radial-gradient(600px 260px at 100% 0%, rgba(95, 196, 232, 0.18), transparent 60%),
     radial-gradient(520px 240px at 0% 0%, rgba(227, 176, 55, 0.16), transparent 56%),
@@ -981,14 +1001,14 @@ section { padding: 92px 0; }
 }
 
 .cta-card h2 {
-  font-size: clamp(36px, 4.2vw, 60px);
-  margin-bottom: 18px;
-  max-width: 11ch;
+  font-size: clamp(34px, 4vw, 54px);
+  margin: 0 auto 18px;
+  max-width: 18ch;
 }
 
 .cta-card p {
-  margin: 0 0 28px;
-  max-width: 34ch;
+  margin: 0 auto 30px;
+  max-width: 46ch;
   font-size: 18px;
   line-height: 1.7;
   color: var(--ink-soft);
@@ -998,6 +1018,7 @@ section { padding: 92px 0; }
   display: flex;
   gap: 16px;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 .cta-visual {
@@ -1235,9 +1256,9 @@ section { padding: 92px 0; }
     gap: 16px;
     padding: 20px;
     border-radius: 26px;
-    background: rgba(34, 95, 124, 0.96);
-    border: 1px solid rgba(255,255,255,0.16);
-    box-shadow: 0 24px 38px rgba(20, 58, 82, 0.16);
+    background: rgba(255, 255, 255, 0.98);
+    border: 1px solid rgba(18, 49, 74, 0.10);
+    box-shadow: 0 24px 38px rgba(20, 58, 82, 0.14);
   }
 
   .hero-card,
@@ -1353,11 +1374,14 @@ section { padding: 92px 0; }
   .hero-kicker { font-size: 18px; }
   .hero-visual { min-height: 360px; }
   .hero-video-shell {
-    height: min(54%, 380px);
-    border-width: 5px;
+    height: min(56%, 400px);
   }
   .hero-strip { gap: 10px; padding: 10px 16px 18px; }
   .hero-strip span { font-size: 10px; padding: 8px 12px; }
+  .whyus-compare,
+  .timeline-tags { grid-template-columns: 1fr; }
+  .whyus-title { font-size: clamp(26px, 8vw, 40px); }
+  .cta-card { padding: 40px 22px; }
   .pill-btn,
   .pill-btn.header-btn,
   .pill-btn.ghost-dark { width: 100%; }
@@ -1370,18 +1394,6 @@ section { padding: 92px 0; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
-
-/* =========================================================
-   Nav logo legibility — sit the wordmark on a light badge so
-   the blue/gold logo reads against the teal nav pill.
-   ========================================================= */
-.site-nav .brand-badge {
-  background: #ffffff;
-  padding: 7px 14px;
-  border-radius: 999px;
-  box-shadow: 0 2px 8px rgba(20, 58, 82, 0.14);
-}
-.site-nav .brand-badge img { height: 34px; }
 
 /* =========================================================
    Calendar popup (Google appointment schedule in a modal).
