@@ -190,17 +190,8 @@ document.addEventListener('DOMContentLoaded', () => {
     countIO.observe(priceCard);
   }
 
-  // Cursor spotlight on dark panels
+  // Magnetic buttons
   if (!reduce && canHover) {
-    document.querySelectorAll('.price-card, .whyus-now').forEach((el) => {
-      el.addEventListener('mousemove', (ev) => {
-        const r = el.getBoundingClientRect();
-        el.style.setProperty('--mx', ((ev.clientX - r.left) / r.width * 100) + '%');
-        el.style.setProperty('--my', ((ev.clientY - r.top) / r.height * 100) + '%');
-      });
-    });
-
-    // Magnetic buttons
     document.querySelectorAll('.pill-btn').forEach((btn) => {
       btn.addEventListener('mousemove', (ev) => {
         const r = btn.getBoundingClientRect();

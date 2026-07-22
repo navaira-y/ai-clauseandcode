@@ -1631,25 +1631,6 @@ section { padding: 92px 0; }
 .has-js .flow-rows.is-in .flow-row:nth-child(2)::after { transition-delay: .48s; }
 .has-js .flow-rows.is-in .flow-row:not(:last-child)::after { transform: scaleY(1); }
 
-/* Spotlight that follows the cursor on the dark panels */
-.price-card,
-.whyus-now { position: relative; overflow: hidden; }
-.price-card > *,
-.whyus-now > * { position: relative; z-index: 1; }
-.price-card::before,
-.whyus-now::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.14), transparent 55%);
-  opacity: 0;
-  transition: opacity .35s ease;
-  pointer-events: none;
-}
-.price-card:hover::before,
-.whyus-now:hover::before { opacity: 1; }
-
 /* Nav condenses on scroll */
 .site-nav .inner { transition: min-height .3s ease, background .3s ease, box-shadow .3s ease; }
 .site-nav .brand-badge img { transition: height .3s ease; }
