@@ -739,21 +739,40 @@ section { padding: 104px 0; }
 .whyus-pillars {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  margin-bottom: 36px;
+  gap: 18px;
+  margin: 0 -18px 36px;
+  justify-items: center;
 }
 
 .whyus-pillar {
-  background: rgba(255, 255, 255, 0.78);
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.55);
   border: 1px solid rgba(45, 109, 139, 0.09);
   border-radius: 28px;
   padding: 32px 28px;
   box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
   transition: box-shadow 0.28s ease, transform 0.22s cubic-bezier(.22,.61,.36,1);
 }
 .whyus-pillar:hover {
   box-shadow: 0 28px 56px rgba(44, 78, 108, 0.18);
   transform: translateY(-3px);
+}
+
+.whyus-pillar.tint-amber {
+  background: linear-gradient(160deg, rgba(227, 176, 55, 0.14), rgba(255, 255, 255, 0.5));
+  border-color: rgba(227, 176, 55, 0.26);
+}
+.whyus-pillar.tint-teal {
+  background: linear-gradient(160deg, rgba(43, 140, 130, 0.13), rgba(255, 255, 255, 0.5));
+  border-color: rgba(43, 140, 130, 0.24);
+}
+.whyus-pillar.tint-gray {
+  background: linear-gradient(160deg, rgba(18, 49, 74, 0.07), rgba(255, 255, 255, 0.5));
+  border-color: rgba(18, 49, 74, 0.13);
 }
 
 .whyus-pillar-icon {
@@ -765,7 +784,23 @@ section { padding: 104px 0; }
   align-items: center;
   justify-content: center;
   color: var(--blue-deep);
-  margin-bottom: 20px;
+  margin: 0 auto 20px;
+}
+
+.whyus-pillar.tint-amber .whyus-pillar-icon {
+  background: linear-gradient(180deg, rgba(227, 176, 55, 0.24), rgba(227, 176, 55, 0.1));
+  border-color: rgba(227, 176, 55, 0.34);
+  color: var(--gold-strong);
+}
+.whyus-pillar.tint-teal .whyus-pillar-icon {
+  background: linear-gradient(180deg, rgba(43, 140, 130, 0.22), rgba(43, 140, 130, 0.09));
+  border-color: rgba(43, 140, 130, 0.32);
+  color: #1f6b63;
+}
+.whyus-pillar.tint-gray .whyus-pillar-icon {
+  background: linear-gradient(180deg, rgba(18, 49, 74, 0.11), rgba(18, 49, 74, 0.04));
+  border-color: rgba(18, 49, 74, 0.16);
+  color: var(--ink-soft);
 }
 
 .whyus-pillar h3 {
