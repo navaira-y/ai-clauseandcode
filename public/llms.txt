@@ -74,6 +74,20 @@ It is trained on the client's own material: services, methodology, writing sampl
 - [Book an intro call](https://ai.clauseandcode.com/book-call/): Schedule directly on the calendar.
 - [Contact](https://ai.clauseandcode.com/contact/): Email, phone, and location.
 
+## Blog
+
+Guides on AI lead magnets, GEO, and getting found and booked by AI. Start at the [blog index](https://ai.clauseandcode.com/blog/).
+
+- [AI Lead Magnets vs Traditional PDFs](https://ai.clauseandcode.com/blog/ai-lead-magnets-vs-pdf-lead-magnets/): Why interactive AI assistants outperform static PDF lead magnets.
+- [The Ultimate Guide to Getting Found and Booked by AI](https://ai.clauseandcode.com/blog/getting-found-and-booked-by-ai/): The full guide to being found, answered and booked by ChatGPT, Gemini and Instagram, in order.
+- [AI Discoverability Checklist & Self-Audit](https://ai.clauseandcode.com/blog/ai-discoverability-checklist/): 25 checks across 5 layers to score a business's current AI discoverability.
+- [Why Your Business Is Invisible to ChatGPT, Gemini, and Instagram](https://ai.clauseandcode.com/blog/why-your-business-is-invisible-to-ai/): How AI assistants decide who to recommend, and why most businesses are missing.
+- [The Real Cost of Lost Enquiries](https://ai.clauseandcode.com/blog/real-cost-of-lost-enquiries/): What unanswered DMs, emails and AI conversations actually cost a business.
+- [How to Build a Custom GPT Lead Magnet](https://ai.clauseandcode.com/blog/custom-gpt-lead-magnet-guide/): A practical walkthrough of building a custom GPT that converts enquiries into bookings.
+- [Instagram Meta AI as a Lead Magnet](https://ai.clauseandcode.com/blog/instagram-meta-ai-lead-magnet/): Turning Instagram DMs into booked calls with an AI assistant.
+- [AI-Optimized Landing Pages](https://ai.clauseandcode.com/blog/ai-optimized-landing-pages/): What it takes to build a landing page AI answer engines can read, trust, and cite.
+- [AI Lead Magnets for Coaches](https://ai.clauseandcode.com/blog/ai-lead-magnets-for-coaches/): How coaches use a free custom GPT session as the front door to high-ticket offers.
+
 ## Contact
 
 - Email: support@clauseandcode.com
