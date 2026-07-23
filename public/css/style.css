@@ -1079,7 +1079,16 @@ section { padding: 104px 0; }
 .blog-hero h1 { margin: 14px 0 12px; font-size: clamp(34px, 4vw, 54px); line-height: 1.02; letter-spacing: -0.03em; font-weight: 800; }
 .blog-hero p { margin: 0; max-width: 62ch; font-size: 17px; line-height: 1.7; color: var(--ink-soft); }
 
+/* Each reading-journey group gets its own labeled section instead of
+   one undifferentiated grid — start here, then problem, then solution,
+   then proof, with the interactive tool called out on its own. */
+.blog-section { display: grid; gap: 16px; }
+.blog-section-head { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.blog-section-head h2 { margin: 0; font-size: 15px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--blue-deep); font-family: var(--mono); }
+.blog-section-head p { margin: 0; font-size: 14px; color: var(--ink-faint); }
+
 .blog-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.blog-grid.is-single { grid-template-columns: 1fr; }
 .blog-card {
   padding: 28px;
   border-radius: 28px;
@@ -1100,6 +1109,40 @@ section { padding: 104px 0; }
 .blog-card h2 { margin: 0; font-size: 22px; line-height: 1.15; font-weight: 800; }
 .blog-card p { margin: 0; color: var(--ink-soft); font-size: 15px; line-height: 1.6; }
 .blog-card .text-link { margin-top: auto; }
+
+/* Featured tool card — the checklist is an interactive scoring tool,
+   not just another article, so it gets a distinct full-width treatment. */
+.blog-feature {
+  padding: 36px;
+  border-radius: 32px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 24px;
+  background: linear-gradient(120deg, rgba(227, 176, 55, 0.12), rgba(95, 196, 232, 0.1));
+  border: 1px solid rgba(227, 176, 55, 0.35);
+  transition: box-shadow 0.3s ease, transform 0.22s cubic-bezier(.22,.61,.36,1);
+}
+.blog-feature:hover { box-shadow: 0 20px 44px rgba(44,78,108,0.18); transform: translateY(-2px); }
+.blog-feature-icon {
+  width: 56px; height: 56px; border-radius: 18px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--gold); color: #18222d; font-size: 24px; font-weight: 800;
+}
+.blog-feature-body h2 { margin: 6px 0 8px; font-size: 24px; line-height: 1.15; font-weight: 800; }
+.blog-feature-body p { margin: 0; color: var(--ink-soft); font-size: 15px; line-height: 1.6; max-width: 60ch; }
+.blog-feature .pill-btn { flex-shrink: 0; }
+
+/* Not-yet-written posts stay linked (so nothing 404s) but read as
+   drafts rather than finished articles, so a visitor isn't surprised
+   by placeholder text. */
+.blog-card.is-draft { opacity: 0.55; }
+.blog-card.is-draft:hover { opacity: 0.85; }
+.blog-card .draft-badge {
+  font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--ink-faint); background: rgba(110, 135, 157, 0.12); border-radius: 999px;
+  padding: 3px 10px; margin-left: auto;
+}
 
 /* ---- Blog post ---- */
 .post-page { padding: 26px 16px 60px; }
@@ -1182,10 +1225,14 @@ section { padding: 104px 0; }
 
 @media (max-width: 860px) {
   .blog-grid { grid-template-columns: 1fr; }
+  .blog-feature { grid-template-columns: auto 1fr; }
+  .blog-feature .pill-btn { grid-column: 1 / -1; width: 100%; justify-content: center; }
 }
 @media (max-width: 640px) {
   .blog-hero, .post-hero, .post-body, .post-related { padding: 28px 22px; border-radius: 28px; }
   .post-cta { padding: 24px; }
+  .blog-feature { padding: 24px; grid-template-columns: 1fr; text-align: center; }
+  .blog-feature-icon { margin: 0 auto; }
 }
 
 /* ---- Calendar modal ---- */
