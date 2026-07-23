@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Two booking calendars: English (Google) and French (Calendly).
   const CAL_URLS = {
     en: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1N0hqLZzUhGglp7uledSaSn9poeD5KJ6XHDVAieU_MRovEV6Uv0-qJ_p8p5BzOTENFBkYS66HZ?gv=true',
-    fr: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ2Qexlh5FsGz01x_fCspDZkkrpTLSwbh1gOSS4Z50QtlyxY76CYd94M8ouaxtDgH572ubCqXR2M?gv=true',
+    fr: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1X8F0PDrwXFU7H_dHT1d9i7cr2IbkbH8V6vOHN6JgaExKUYm3GSOroiFaL1hpGk4laHeBTobbl?gv=true',
   };
   const bookTriggers = document.querySelectorAll('[data-book]');
 

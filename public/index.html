@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('has-js');requestAnimationFrame(function(){requestAnimationFrame(function(){document.documentElement.classList.add('loaded');});});</script>
-<link rel="stylesheet" href="/css/style.css?v=16">
-<script src="/js/i18n.js?v=16"></script>
+<link rel="stylesheet" href="/css/style.css?v=18">
+<script src="/js/i18n.js?v=18"></script>
 </head>
 <body>
 
@@ -148,9 +148,15 @@
 
           <div class="install-card island-card">
             <div class="install-num">04</div>
-            <div class="install-content">
-              <h3 class="install-title-static" data-i18n="fl.title">The connected flow</h3>
-              <p class="install-teaser" data-i18n="fl.teaser">Every touchpoint routes people back to you, automatically.</p>
+            <div class="install-content exp">
+              <h3 class="install-title-h"><button class="exp-head" aria-expanded="false">
+                <span class="exp-head-text">
+                  <span class="install-title-text" data-i18n="fl.title">The connected flow</span>
+                  <span class="install-teaser" data-i18n="fl.teaser">Every touchpoint routes people back to you, automatically.</span>
+                </span>
+                <span class="exp-icon" aria-hidden="true"></span>
+              </button></h3>
+              <div class="exp-panel"><div class="exp-inner">
               <div class="flow-steps">
                 <div class="flow-step exp">
                   <button class="exp-head" aria-expanded="false">
@@ -180,6 +186,7 @@
                   </div></div>
                 </div>
               </div>
+              </div></div>
             </div>
           </div>
 
@@ -365,6 +372,6 @@
     </section>
   </main>
 
-  <script src="/js/main.js?v=16"></script>
+  <script src="/js/main.js?v=18"></script>
 </body>
 </html>

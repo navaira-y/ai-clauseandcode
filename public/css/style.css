@@ -710,19 +710,20 @@ section { padding: 92px 0; }
   transform: translate(-50%, -50%);
 }
 .exp-icon::after { transform: translate(-50%, -50%) rotate(90deg); transition: transform .3s ease; }
-.exp.open .exp-icon::after { transform: translate(-50%, -50%) rotate(0deg); }
+.exp-head[aria-expanded="true"] .exp-icon::after { transform: translate(-50%, -50%) rotate(0deg); }
 .exp-head:hover .exp-icon { background: #c7ebf1; border-color: var(--blue); transform: scale(1.08); }
 .exp-head:hover .install-title-text { color: var(--blue-deep); }
-.exp.open .exp-icon { background: var(--blue); border-color: var(--blue); }
-.exp.open .exp-icon::before,
-.exp.open .exp-icon::after { background: #fff; }
+.exp-head[aria-expanded="true"] .exp-icon { background: var(--blue); border-color: var(--blue); }
+.exp-head[aria-expanded="true"] .exp-icon::before,
+.exp-head[aria-expanded="true"] .exp-icon::after { background: #fff; }
 
 .exp-panel {
   display: grid;
   grid-template-rows: 0fr;
   transition: grid-template-rows .35s ease;
 }
-.exp.open .exp-panel { grid-template-rows: 1fr; }
+/* child combinator so an open card only opens its own panel, not nested ones */
+.exp.open > .exp-panel { grid-template-rows: 1fr; }
 .exp-inner { overflow: hidden; }
 .exp-inner > :first-child { margin-top: 14px; }
 
