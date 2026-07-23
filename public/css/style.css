@@ -174,24 +174,24 @@ section { padding: 104px 0; }
 .cursor-ring {
   position: fixed;
   top: 0; left: 0;
-  width: 36px; height: 36px;
+  width: 22px; height: 22px;
   border-radius: 50%;
   border: 2px solid var(--gold);
-  background: rgba(227, 176, 55, 0.08);
+  background: rgba(227, 176, 55, 0.06);
   pointer-events: none;
   z-index: 9999;
   transform: translate(-50%, -50%);
-  transition: width 0.18s ease, height 0.18s ease, border-color 0.18s ease, background 0.18s ease, transform 0.06s linear;
+  transition: width 0.15s ease, height 0.15s ease, border-color 0.15s ease, background 0.15s ease;
   will-change: transform;
 }
 .cursor-ring.hovered {
-  width: 54px; height: 54px;
+  width: 32px; height: 32px;
   border-color: var(--blue);
-  background: rgba(45, 109, 139, 0.09);
+  background: rgba(45, 109, 139, 0.07);
 }
 .cursor-ring.clicking {
-  width: 22px; height: 22px;
-  background: rgba(227, 176, 55, 0.28);
+  width: 12px; height: 12px;
+  background: rgba(227, 176, 55, 0.32);
 }
 
 .sparkle-canvas {
