@@ -5,7 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Book a Call — Clause &amp; Code</title>
 <meta name="description" content="Book your intro call with Clause & Code, right here on the site.">
+<link rel="canonical" href="https://ai.clauseandcode.com/book-call/">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Clause & Code">
+<meta property="og:title" content="Book a Call — Clause & Code">
+<meta property="og:description" content="Book your intro call with Clause & Code, right here on the site.">
+<meta property="og:url" content="https://ai.clauseandcode.com/book-call/">
+<meta property="og:image" content="https://ai.clauseandcode.com/assets/logo-full.png">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Book a Call — Clause & Code">
+<meta name="twitter:description" content="Book your intro call with Clause & Code, right here on the site.">
+<meta name="twitter:image" content="https://ai.clauseandcode.com/assets/logo-full.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -66,53 +79,7 @@
     </div>
   </main>
 
-  <script>
-    (function () {
-      var urls = {
-        en: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1N0hqLZzUhGglp7uledSaSn9poeD5KJ6XHDVAieU_MRovEV6Uv0-qJ_p8p5BzOTENFBkYS66HZ?gv=true'
-      };
-      var frUrl = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1X8F0PDrwXFU7H_dHT1d9i7cr2IbkbH8V6vOHN6JgaExKUYm3GSOroiFaL1hpGk4laHeBTobbl?gv=true';
-      var frame = document.getElementById('bookCallFrame');
-      var iframeWrap = document.getElementById('bookCallEmbedWrap');
-      var frBtnWrap = document.getElementById('bookCallFrBtnWrap');
-      var frBtnMounted = false;
-
-      function mountFrButton() {
-        if (frBtnMounted) return;
-        var render = function () {
-          if (window.calendar && calendar.schedulingButton) {
-            calendar.schedulingButton.load({
-              url: frUrl,
-              color: '#039BE5',
-              label: 'Réserver un rendez-vous',
-              target: document.getElementById('bookCallFrBtn'),
-            });
-            frBtnMounted = true;
-          } else {
-            setTimeout(render, 150);
-          }
-        };
-        render();
-      }
-
-      document.querySelectorAll('[data-cal-lang]').forEach(function (b) {
-        b.addEventListener('click', function () {
-          document.querySelectorAll('[data-cal-lang]').forEach(function (x) {
-            x.classList.toggle('is-active', x === b);
-          });
-          if (b.dataset.calLang === 'fr') {
-            iframeWrap.style.display = 'none';
-            frBtnWrap.style.display = 'block';
-            mountFrButton();
-          } else {
-            frBtnWrap.style.display = 'none';
-            iframeWrap.style.display = '';
-            frame.src = urls[b.dataset.calLang];
-          }
-        });
-      });
-    })();
-  </script>
+  <script src="/js/book-call.js?v=1"></script>
   <script src="/js/main.js?v=15"></script>
 </body>
 </html>

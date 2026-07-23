@@ -5,6 +5,33 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 const PUBLIC_DIR = path.join(__dirname, 'public');
 
+app.disable('x-powered-by');
+
+const CSP = [
+  "default-src 'self'",
+  "script-src 'self' https://calendar.google.com",
+  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://calendar.google.com",
+  "font-src 'self' https://fonts.gstatic.com",
+  "img-src 'self' data:",
+  "media-src 'self'",
+  "frame-src https://calendar.google.com",
+  "connect-src 'self'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "frame-ancestors 'self'",
+  'upgrade-insecure-requests',
+].join('; ');
+
+app.use((req, res, next) => {
+  res.setHeader('Content-Security-Policy', CSP);
+  res.setHeader('Strict-Transport-Security', 'max-age=63072000; includeSubDomains');
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+  res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  res.setHeader('Permissions-Policy', 'geolocation=(), microphone=(), camera=()');
+  next();
+});
+
 // Serve everything in /public as static files (css, js, images).
 // HTML must always revalidate so content changes show up immediately.
 // Other assets (css/js/images/video) are versioned via ?v= query strings,
