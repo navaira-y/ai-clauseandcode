@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Call — Clause &amp; Code</title>
+<meta name="description" content="Book your intro call with Clause & Code, right here on the site.">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<style>
+  .book-call-page { padding: 140px 0 92px; }
+  .book-call-shell { max-width: var(--wrap); margin: 0 auto; padding: 0 16px; }
+  .book-call-embed { width: 100%; height: 780px; border: none; border-radius: 24px; overflow: hidden; }
+  .book-call-embed-wrap.island-card { padding: 0; overflow: hidden; }
+  .book-call-langs { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; margin-bottom: 18px; }
+  @media (max-width: 560px) {
+    .book-call-page { padding: 110px 0 60px; }
+    .book-call-embed { height: 900px; }
+  }
+</style>
+</head>
+<body>
+  <header class="site-nav" id="siteNav">
+    <div class="inner">
+      <a class="brand brand-badge" href="/" aria-label="Clause & Code home">
+        <img src="/assets/logo-full.png" alt="Clause &amp; Code">
+      </a>
+      <a class="pill-btn header-btn" href="/contact/">Send a message →</a>
+    </div>
+  </header>
+
+  <main class="book-call-page">
+    <div class="book-call-shell">
+      <section style="margin-bottom: 28px;">
+        <span class="eyebrow">Book a call</span>
+        <h1 style="margin: 8px 0 6px;">Grab a time that works for you.</h1>
+        <p style="margin: 0; color: var(--ink-faint);">Pick a slot below and you're set, no forms, no back-and-forth.</p>
+      </section>
+
+      <div class="book-call-langs">
+        <span class="cal-langs-label">🌐 Choose your language</span>
+        <div class="cal-lang-group">
+          <button type="button" class="cal-lang is-active" data-cal-lang="en">English</button>
+          <button type="button" class="cal-lang" data-cal-lang="fr">Français</button>
+        </div>
+      </div>
+
+      <div class="book-call-embed-wrap island-card">
+        <iframe
+          id="bookCallFrame"
+          class="book-call-embed"
+          src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1N0hqLZzUhGglp7uledSaSn9poeD5KJ6XHDVAieU_MRovEV6Uv0-qJ_p8p5BzOTENFBkYS66HZ?gv=true"
+          title="Book an intro call with Clause & Code">
+        </iframe>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var urls = {
+        en: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1N0hqLZzUhGglp7uledSaSn9poeD5KJ6XHDVAieU_MRovEV6Uv0-qJ_p8p5BzOTENFBkYS66HZ?gv=true',
+        fr: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ2Qexlh5FsGz01x_fCspDZkkrpTLSwbh1gOSS4Z50QtlyxY76CYd94M8ouaxtDgH572ubCqXR2M?gv=true'
+      };
+      var frame = document.getElementById('bookCallFrame');
+      document.querySelectorAll('[data-cal-lang]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          frame.src = urls[b.dataset.calLang];
+          document.querySelectorAll('[data-cal-lang]').forEach(function (x) {
+            x.classList.toggle('is-active', x === b);
+          });
+        });
+      });
+    })();
+  </script>
+  <script src="/js/main.js?v=15"></script>
+</body>
+</html>
