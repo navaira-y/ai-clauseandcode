@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Optimized Landing Pages: Rank in Google and AI Search</title>
+<meta name="description" content="What actually makes a landing page quotable by ChatGPT and Gemini, what does nothing, and the build checklist, including the honest truth about llms.txt.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Clause &amp; Code">
+<link rel="canonical" href="https://ai.clauseandcode.com/blog/ai-optimized-landing-pages/">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/favicon.png">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Clause & Code">
+<meta property="og:title" content="AI Optimized Landing Pages: Rank in Google and AI Search">
+<meta property="og:description" content="What actually makes a landing page quotable by ChatGPT and Gemini, what does nothing, and the build checklist, including the honest truth about llms.txt.">
+<meta property="og:url" content="https://ai.clauseandcode.com/blog/ai-optimized-landing-pages/">
+<meta property="og:image" content="https://ai.clauseandcode.com/assets/logo-full.png">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Optimized Landing Pages: Rank in Google and AI Search">
+<meta name="twitter:description" content="What actually makes a landing page quotable by ChatGPT and Gemini, what does nothing, and the build checklist, including the honest truth about llms.txt.">
+<meta name="twitter:image" content="https://ai.clauseandcode.com/assets/logo-full.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "AI Optimized Landing Pages That Rank in Both Google and AI Search Engines",
+  "description": "What actually makes a landing page quotable by ChatGPT and Gemini, what does nothing, and the build checklist, including the honest truth about llms.txt.",
+  "author": { "@type": "Organization", "name": "Clause & Code" },
+  "publisher": { "@type": "Organization", "name": "Clause & Code", "url": "https://ai.clauseandcode.com/" },
+  "mainEntityOfPage": "https://ai.clauseandcode.com/blog/ai-optimized-landing-pages/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is an AI optimised landing page?",
+      "acceptedAnswer": { "@type": "Answer", "text": "An AI optimised landing page is one built so that AI assistants can find, read, understand and quote it. In practice that means being indexed in multiple search indexes, serving content in HTML rather than JavaScript only, identifying the business as an entity with structured data, phrasing headings as questions, answering in self contained blocks, stating concrete facts such as price and location, and being corroborated by independent sources elsewhere on the web." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does llms.txt actually work?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The current evidence says it does very little for visibility. No major AI provider has publicly committed to using it in production, Google has stated explicitly that it does not support it, and server log studies covering hundreds of millions of AI crawler visits show the file is almost never requested. Adoption sits at roughly one in ten domains, and among the most AI cited domains it is nearly absent. It is cheap to add and harmless when implemented correctly, but it should not be sold or bought as a way to get cited." }
+    },
+    {
+      "@type": "Question",
+      "name": "How is GEO different from SEO?",
+      "acceptedAnswer": { "@type": "Answer", "text": "SEO optimises for ranking in a list of links, where the goal is a click. Generative engine optimisation optimises for being quoted inside a generated answer, where there may be no click at all. GEO puts more weight on explicit facts, self contained answers, structured data, entity clarity and corroboration. The technical foundations are shared, so a well optimised page serves both." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does schema markup help with AI search?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It helps by making your content and your business machine readable, which is necessary. It is not sufficient on its own. Structured data cannot compensate for a page that states no facts, or for a business that no independent source has ever mentioned." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does Bing matter for AI visibility?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Because reporting on how ChatGPT answers business related queries indicates it relies substantially on Bing indexed results. A business that has only ever submitted its sitemap to Google may be effectively invisible to the most widely used assistant. Verifying your site in Bing Webmaster Tools is free and takes minutes." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can one landing page rank in both Google and AI search?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, and it should. The requirements overlap heavily. The main additions for AI are explicit factual statements, question phrased headings, self contained answers and an FAQ block with schema. None of these harm traditional rankings." }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to see results?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Indexing can happen within days of submission. Structural and schema work takes effect as pages are recrawled, typically within weeks. Corroboration through reviews, listings and mentions builds over months and is the slowest and most durable part. Treat any promise of AI citations within days as a warning sign." }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I write separate content for AI and for humans?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Maintaining two versions is unnecessary and creates duplicate content risk. Write one page that answers real questions clearly and states real facts. That serves both audiences, and the discipline usually improves the page for humans too." }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ai.clauseandcode.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://ai.clauseandcode.com/blog/" },
+    { "@type": "ListItem", "position": 3, "name": "AI Optimized Landing Pages", "item": "https://ai.clauseandcode.com/blog/ai-optimized-landing-pages/" }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css?v=18">
+</head>
+<body>
+  <header class="site-nav" id="siteNav">
+    <div class="inner">
+      <a class="brand brand-badge" href="/" aria-label="Clause & Code home">
+        <img src="/assets/logo-full.png" alt="Clause &amp; Code">
+      </a>
+      <a class="pill-btn header-btn" href="/book-call/" data-book>Book a call →</a>
+    </div>
+  </header>
+
+  <main class="post-page">
+    <div class="post-shell">
+      <p class="blog-back"><a class="text-link" href="/blog/">← Back to blog</a></p>
+
+      <section class="post-hero island-card">
+        <span class="eyebrow">Solution Deep Dive</span>
+        <h1>AI Optimized Landing Pages That Rank in Both Google and AI Search Engines</h1>
+        <p class="post-byline">Clause &amp; Code <span class="dot"></span>13 min read</p>
+      </section>
+
+      <article class="post-body island-card">
+        <p>There is a lot of advice circulating about optimising pages for AI search, and a fair amount of it is wrong. Some of it is being sold as a service.</p>
+        <p>This article separates what has evidence behind it from what does not. It covers what actually makes a page quotable inside an AI generated answer, what makes no measurable difference, and how to build a landing page that performs for both traditional search and AI assistants without maintaining two versions of anything.</p>
+
+        <div class="post-callout"><strong>The short version:</strong> the fundamentals have not been replaced, they have been extended. A page that AI engines quote is a page that is indexed in more than one place, states facts explicitly, answers questions in self contained blocks, identifies its owner as a real entity, and is corroborated elsewhere on the web. Most of the new tactics being marketed do very little.</div>
+
+        <h2>What AI optimisation actually means</h2>
+        <p>Traditional SEO optimises for a ranked list of links. Somebody clicks, arrives, and reads.</p>
+        <p>Generative engine optimisation, sometimes called answer engine optimisation, optimises for something different: being quoted or cited inside an answer that the user may never click through from. The unit of value is the extract, not the visit.</p>
+        <p>That difference drives everything below. When a model assembles an answer, it needs blocks of text it can lift with confidence: a definition, a price, a process, a direct answer to a specific question. Prose that builds an argument over four paragraphs is excellent for a human reader and nearly useless for extraction.</p>
+        <p>The good news, and it is genuine: a page built this way also performs well in classic search, because clear structure, real answers and clean technical foundations were always what search rewarded. You are not choosing between two strategies.</p>
+
+        <h2>The five layers of an AI optimised landing page</h2>
+
+        <h3>Layer 1: Reachability</h3>
+        <p>Nothing else matters if the page cannot be read.</p>
+        <ol>
+          <li><strong>Get <a href="/blog/why-your-business-is-invisible-to-ai/">indexed in both Google and Bing</a>.</strong> Bing is not an afterthought here. Reporting on how ChatGPT handles business queries indicates it draws substantially on Bing indexed results alongside sources like Foursquare, Yelp, the Better Business Bureau and industry directories. Most businesses submit a sitemap to Google Search Console and never open Bing Webmaster Tools. That single omission is one of the most common causes of AI invisibility.</li>
+          <li><strong>Serve your content in HTML.</strong> Right click, view page source, and search for a sentence from your page. If it is not there, your text is being injected by JavaScript after load, and some crawlers will never see it. This is a very common failure on modern site builders.</li>
+          <li><strong>Allow the crawlers you want in robots.txt.</strong> Blocking AI crawlers and then wondering why AI does not mention you is a real and frequent contradiction. Decide deliberately.</li>
+          <li><strong>Keep the page fast and stable.</strong> Core Web Vitals still matter for search, and heavy video hero sections are the usual culprit on landing pages built for conversion.</li>
+        </ol>
+
+        <h3>Layer 2: Entity clarity</h3>
+        <p>An AI system needs to know <em>who</em> this page belongs to before it will recommend that entity to anyone.</p>
+        <ol>
+          <li>State your business name, city and country as visible text, not only in a logo image.</li>
+          <li>Add Organization or ProfessionalService schema in JSON-LD, with name, address, contact details and sameAs links to your verified profiles.</li>
+          <li>Keep your name, address and phone details identical everywhere you appear. Fragmented details fragment your entity.</li>
+          <li>Name real humans. An About section with real people and credentials does more for trust signals than any amount of copy about passion and excellence.</li>
+        </ol>
+
+        <h3>Layer 3: Extractable structure</h3>
+        <p>This is the craft layer, and where most landing pages fail hardest, because good conversion copy and good extractable copy pull in different directions.</p>
+        <ol>
+          <li><strong>Phrase headings as the questions people ask.</strong> "How much does it cost?" outperforms "Investment" for extraction, even though the latter looks better in a design mockup.</li>
+          <li><strong>Answer in the first sentence beneath the heading.</strong> Then elaborate. Do not build to the answer.</li>
+          <li><strong>Write self contained blocks.</strong> Take any paragraph, read it with nothing above or below it, and ask whether it still makes complete sense. Engines quote in isolation. Answers that depend on surrounding context get skipped.</li>
+          <li><strong>State facts explicitly.</strong> Prices or ranges, timelines, what is included, what is not, who it is for, where you operate. An engine cannot quote a fact you did not state, and vagueness is the single most common reason a commercially strong page never gets cited.</li>
+          <li><strong>Include a real FAQ section.</strong> Real questions in the phrasing people use, marked up with FAQPage schema. This is consistently the most quoted format.</li>
+          <li><strong>Use tables for comparisons.</strong> Structured comparisons extract cleanly and are disproportionately quoted.</li>
+        </ol>
+
+        <h3>Layer 4: Corroboration</h3>
+        <p>A single page asserting something is a claim. Multiple independent sources agreeing is evidence, and models are built to prefer evidence.</p>
+        <ol>
+          <li>A claimed, complete Google Business Profile.</li>
+          <li>Genuine reviews, on any credible platform. Most small service businesses have none, not because clients were unhappy but because nobody asked.</li>
+          <li>Listings in directories relevant to your country and industry.</li>
+          <li>At least one mention of your business on a site you do not control.</li>
+        </ol>
+        <p>No amount of on page optimisation substitutes for this layer. It is also the slowest, which is why starting it early matters more than perfecting your markup.</p>
+
+        <h3>Layer 5: Freshness and depth</h3>
+        <ol>
+          <li>Date stamp your pages and update them genuinely, not cosmetically.</li>
+          <li>Support the landing page with content that answers adjacent questions. A single page cannot cover a topic, and topical depth is part of how authority is assessed.</li>
+          <li>Link out to primary sources where you cite facts. It is a trust signal for readers and engines both, and it costs you nothing.</li>
+        </ol>
+
+        <h2>The honest section: what does not work</h2>
+        <p>This is the part you will not find in most articles on this topic, because several of these tactics are being sold.</p>
+
+        <h3>llms.txt is not the win it is being marketed as</h3>
+        <p><a href="https://llmstxt.org/" target="_blank" rel="noopener noreferrer">llms.txt</a> is a proposed convention: a Markdown file at your site root that lists and describes your important content, intended to give AI systems a curated map of your site.</p>
+        <p>The evidence as of 2026 is not encouraging.</p>
+        <ol>
+          <li><strong>The engines have not committed to it.</strong> No major AI provider has publicly committed to reading or acting on llms.txt in production. Google has been explicit: Gary Illyes confirmed Google does not support it and is not planning to, and John Mueller compared it to the long discredited keywords meta tag.</li>
+          <li><strong>The crawlers are not fetching it.</strong> <a href="https://ppc.land/llms-txt-adoption-rises-8-8x-but-97-of-files-get-zero-ai-requests/" target="_blank" rel="noopener noreferrer">One analysis covering more than 500 million AI bot visits</a> over a 90 day window found only a few hundred direct requests for the file. Multiple server log studies converge on the same conclusion: the overwhelming majority of deployed llms.txt files are never requested by AI crawlers at all.</li>
+          <li><strong>It does not correlate with being cited.</strong> In <a href="https://ahrefs.com/blog/llmstxt-study/" target="_blank" rel="noopener noreferrer">one study of the most AI cited domains</a>, almost none had an llms.txt file. Adoption across the web sits at roughly one in ten domains depending on the dataset, and a significant share of those files are empty plugin stubs.</li>
+          <li><strong>A common implementation actively hurts.</strong> Generating Markdown copies of every page, if those copies are indexable, creates duplicate content at scale, which dilutes crawl budget and can suppress the original pages.</li>
+        </ol>
+        <p><strong>So should you add one?</strong> If it takes you fifteen minutes and you understand it as a bet on the agentic web rather than a visibility tactic, fine. It is cheap and harmless when implemented correctly. But if anyone tells you an llms.txt file will get you cited by ChatGPT, they are selling something the evidence does not support. Put the same hour into getting indexed in Bing and it will do more.</p>
+
+        <h3>Other things that do less than claimed</h3>
+        <ol>
+          <li><strong>Publishing a custom GPT.</strong> Valuable as a tool for your own audience. It <a href="/blog/custom-gpt-lead-magnet-guide/">does not influence whether an assistant recommends your business to strangers</a>.</li>
+          <li><strong>Keyword density.</strong> Writing "AI landing page Dubai" nine times does nothing for extraction and reads badly to humans, which is now the same problem.</li>
+          <li><strong>AI generated bulk content.</strong> Volume without expertise produces pages nothing wants to quote. Models are increasingly good at recognising content that says nothing.</li>
+          <li><strong>Schema alone.</strong> Structured data makes you readable, not recommendable. It is necessary and not sufficient. A perfectly marked up page with no <a href="/blog/getting-found-and-booked-by-ai/">corroboration</a> still loses to a competitor with fifty reviews.</li>
+        </ol>
+
+        <h2>The build checklist</h2>
+        <p><em>See the scored version of this same material in our <a href="/blog/ai-discoverability-checklist/">AI Discoverability Checklist &amp; Self-Audit</a>.</em></p>
+        <p>Work top to bottom. Sequence matters more than effort.</p>
+        <p><strong>Technical</strong></p>
+        <ol>
+          <li>Indexed and verified in both <a href="https://search.google.com/search-console/about" target="_blank" rel="noopener noreferrer">Google Search Console</a> and <a href="https://www.bing.com/webmasters/about" target="_blank" rel="noopener noreferrer">Bing Webmaster Tools</a>, sitemaps submitted.</li>
+          <li>Content present in raw HTML.</li>
+          <li>robots.txt deliberately configured.</li>
+          <li>Self referencing canonical tag.</li>
+          <li>Core Web Vitals passing on mobile.</li>
+          <li>Open Graph and Twitter card tags with a share image. If your traffic arrives through WhatsApp forwards, as it does for most UAE service businesses, this is a conversion issue as much as a technical one.</li>
+        </ol>
+        <p><strong>Entity</strong></p>
+        <ol start="7">
+          <li>Business name, city and country as visible text.</li>
+          <li>Organization or ProfessionalService schema with address, contact details and sameAs links.</li>
+          <li>Consistent name, address and phone details everywhere.</li>
+          <li>Real people named, with credentials.</li>
+        </ol>
+        <p><strong>Content</strong></p>
+        <ol start="11">
+          <li>Title tag containing service, audience and location. Not just your brand name and not a term you invented.</li>
+          <li>Question phrased headings.</li>
+          <li>Direct answers in the first sentence.</li>
+          <li>Explicit facts: price, timeline, inclusions, exclusions.</li>
+          <li>FAQ section with FAQPage schema.</li>
+          <li>At least one comparison table.</li>
+          <li>Outbound links to primary sources.</li>
+        </ol>
+        <p><strong>Off page</strong></p>
+        <ol start="18">
+          <li><a href="https://www.google.com/business/" target="_blank" rel="noopener noreferrer">Google Business Profile</a> claimed and complete.</li>
+          <li>Reviews being actively requested.</li>
+          <li>Three or more relevant directory listings.</li>
+          <li>At least one independent mention.</li>
+        </ol>
+
+        <h2>Where conversion and extraction conflict, and what to do about it</h2>
+        <p>Good landing page copy is short, punchy and builds tension. Good extractable copy is explicit, complete and front loads answers. These genuinely pull against each other, and pretending otherwise produces a page that does one job badly.</p>
+        <p>The resolution most businesses land on: keep the top of the page for humans, and build the lower half for machines and for the sceptical reader who scrolls.</p>
+        <ol>
+          <li>Above the fold: a clear headline, one sentence of specificity, a call to action.</li>
+          <li>Middle: what is included, stated as facts, with a table.</li>
+          <li>Lower: the FAQ block, which is where extraction happens and where objections get handled at the same time.</li>
+          <li>Footer: full entity details, address, contact.</li>
+        </ol>
+        <p>The FAQ block is the piece that serves both purposes at once, which is why it belongs on every commercial page you own rather than on a separate FAQ page nobody visits.</p>
+
+        <h2>The summary</h2>
+        <p>There is no secret technical file, no markup trick and no plugin that gets a business quoted by AI assistants. What works is unglamorous and durable: be reachable in more than one index, be identifiable as a real business in a real place, state facts plainly, answer questions in blocks that stand alone, and be corroborated by sources you do not own.</p>
+        <p>Every business that gets this right also happens to have a better page for humans, which is the useful part. The work is not being done twice.</p>
+        <p>If you would rather have this built than researched, that is what we do. Clause &amp; Code installs a complete AI client system for coaches, consultants and professional practices: an AI readable landing page built to the standard described above, your own custom GPT, your Gemini Gem, Meta AI answering your Instagram DMs, and the routing that connects all of it to your booking. Fixed price, installed in days.</p>
+        <p><a href="/#install">See what is included</a> or <a href="/#contact">book an intro call</a>.</p>
+      </article>
+
+      <section class="post-related island-card">
+        <h3>About Clause &amp; Code</h3>
+        <p>Clause &amp; Code is a UAE company registered at Sharjah Research Technology and Innovation Park (SRTIP), Sharjah, United Arab Emirates. We build operational and AI systems for businesses, including the AI Ecosystem, a complete client acquisition system for coaches, consultants and professional practices, installed in days at a fixed price. Serving clients across the UAE and the wider GCC.</p>
+      </section>
+
+      <section class="faq-list">
+        <details class="faq-item island-card">
+          <summary><span>What is an AI optimised landing page?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>An AI optimised landing page is one built so that AI assistants can find, read, understand and quote it. In practice that means being indexed in multiple search indexes, serving content in HTML rather than JavaScript only, identifying the business as an entity with structured data, phrasing headings as questions, answering in self contained blocks, stating concrete facts such as price and location, and being corroborated by independent sources elsewhere on the web.</p>
+          </div>
+        </details>
+        <details class="faq-item island-card">
+          <summary><span>Does llms.txt actually work?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>The current evidence says it does very little for visibility. No major AI provider has publicly committed to using it in production, Google has stated explicitly that it does not support it, and server log studies covering hundreds of millions of AI crawler visits show the file is almost never requested. Adoption sits at roughly one in ten domains, and among the most AI cited domains it is nearly absent. It is cheap to add and harmless when implemented correctly, but it should not be sold or bought as a way to get cited.</p>
+          </div>
+        </details>
+        <details class="faq-item island-card">
+          <summary><span>How is GEO different from SEO?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>SEO optimises for ranking in a list of links, where the goal is a click. Generative engine optimisation optimises for being quoted inside a generated answer, where there may be no click at all. GEO puts more weight on explicit facts, self contained answers, structured data, entity clarity and corroboration. The technical foundations are shared, so a well optimised page serves both.</p>
+          </div>
+        </details>
+        <details class="faq-item island-card">
+          <summary><span>Does schema markup help with AI search?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>It helps by making your content and your business machine readable, which is necessary. It is not sufficient on its own. Structured data cannot compensate for a page that states no facts, or for a business that no independent source has ever mentioned.</p>
+          </div>
+        </details>
+        <details class="faq-item island-card">
+          <summary><span>Why does Bing matter for AI visibility?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>Because reporting on how ChatGPT answers business related queries indicates it relies substantially on Bing indexed results. A business that has only ever submitted its sitemap to Google may be effectively invisible to the most widely used assistant. Verifying your site in Bing Webmaster Tools is free and takes minutes.</p>
+          </div>
+        </details>
+        <details class="faq-item island-card">
+          <summary><span>Can one landing page rank in both Google and AI search?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>Yes, and it should. The requirements overlap heavily. The main additions for AI are explicit factual statements, question phrased headings, self contained answers and an FAQ block with schema. None of these harm traditional rankings.</p>
+          </div>
+        </details>
+        <details class="faq-item island-card">
+          <summary><span>How long does it take to see results?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>Indexing can happen within days of submission. Structural and schema work takes effect as pages are recrawled, typically within weeks. Corroboration through reviews, listings and mentions builds over months and is the slowest and most durable part. Treat any promise of AI citations within days as a warning sign.</p>
+          </div>
+        </details>
+        <details class="faq-item island-card">
+          <summary><span>Should I write separate content for AI and for humans?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>No. Maintaining two versions is unnecessary and creates duplicate content risk. Write one page that answers real questions clearly and states real facts. That serves both audiences, and the discipline usually improves the page for humans too.</p>
+          </div>
+        </details>
+      </section>
+
+      <section class="post-cta island-card">
+        <p>Want a landing page already built to this standard?</p>
+        <a href="/book-call/" class="pill-btn" data-book>Book an intro call →</a>
+      </section>
+
+      <section class="post-related island-card">
+        <h3>Related reading</h3>
+        <ul>
+          <li><a class="text-link" href="/blog/getting-found-and-booked-by-ai/">The Ultimate Guide to Getting Found and Booked by AI in 2026</a></li>
+          <li><a class="text-link" href="/blog/why-your-business-is-invisible-to-ai/">Why Your Business Is Invisible to ChatGPT, Gemini, and Instagram</a></li>
+          <li><a class="text-link" href="/blog/ai-discoverability-checklist/">AI Discoverability Checklist &amp; Self-Audit</a></li>
+          <li><a class="text-link" href="/blog/">See all posts</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-logo-col">
+          <a class="footer-brand footer-brand-badge" href="/" aria-label="Clause & Code home">
+            <img src="/assets/logo-horizontal.png" alt="Clause &amp; Code">
+          </a>
+        </div>
+        <div class="footer-links">
+          <a class="text-link" href="/blog/">Blog</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Clause &amp; Code. All rights reserved.</p>
+        <p class="footer-tag">Product of Clause &amp; Code</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="/js/main.js?v=15"></script>
+</body>
+</html>
