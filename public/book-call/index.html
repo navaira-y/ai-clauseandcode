@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=15">
+<link rel="stylesheet" href="/css/style.css?v=19">
 <!-- Google Calendar Appointment Scheduling begin -->
 <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet">
 <script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
@@ -44,6 +44,7 @@
 </script>
 <style>
   .book-call-page { padding: 140px 0 92px; }
+  .book-call-intro { padding: 0; margin-bottom: 28px; }
   .book-call-shell { max-width: var(--wrap); margin: 0 auto; padding: 0 16px; }
   .book-call-embed { width: 100%; height: 780px; border: none; border-radius: 24px; overflow: hidden; }
   .book-call-embed-wrap.island-card { padding: 0; overflow: hidden; }
@@ -55,6 +56,8 @@
 </style>
 </head>
 <body>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <canvas class="sparkle-canvas" id="sparkleCanvas" aria-hidden="true"></canvas>
   <header class="site-nav" id="siteNav">
     <div class="inner">
       <a class="brand brand-badge" href="/" aria-label="Clause & Code home">
@@ -66,7 +69,7 @@
 
   <main class="book-call-page">
     <div class="book-call-shell">
-      <section style="margin-bottom: 28px;">
+      <section class="book-call-intro">
         <span class="eyebrow">Book a call</span>
         <h1 style="margin: 8px 0 6px;">Grab a time that works for you.</h1>
         <p style="margin: 0; color: var(--ink-faint);">Pick a slot below and you're set, no forms, no back-and-forth.</p>
