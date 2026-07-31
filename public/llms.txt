@@ -88,6 +88,10 @@ Guides on AI lead magnets, GEO, and getting found and booked by AI. Start at the
 - [AI-Optimized Landing Pages](https://ai.clauseandcode.com/blog/ai-optimized-landing-pages/): What it takes to build a landing page AI answer engines can read, trust, and cite.
 - [AI Lead Magnets for Coaches](https://ai.clauseandcode.com/blog/ai-lead-magnets-for-coaches/): How coaches use a free custom GPT session as the front door to high-ticket offers.
 
+## Languages
+
+The full site (homepage, blog, contact, booking) is also published in French at [/fr/](https://ai.clauseandcode.com/fr/) and Arabic at [/ar/](https://ai.clauseandcode.com/ar/). Each page links to its English, French and Arabic versions via hreflang.
+
 ## Contact
 
 - Email: support@clauseandcode.com

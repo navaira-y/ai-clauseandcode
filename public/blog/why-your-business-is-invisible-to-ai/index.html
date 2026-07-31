@@ -1,29 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Why ChatGPT Can't Find Your Business (And How to Fix It)</title>
-<meta name="description" content="45% of consumers now use AI to find local businesses. Here is exactly how ChatGPT, Gemini and Instagram decide who to recommend, and why your business is missing.">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="author" content="Clause &amp; Code">
-<link rel="canonical" href="https://ai.clauseandcode.com/blog/why-your-business-is-invisible-to-ai/">
-<link rel="icon" type="image/png" href="/assets/favicon.png">
-<link rel="apple-touch-icon" href="/assets/favicon.png">
-
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="Clause & Code">
-<meta property="og:title" content="Why ChatGPT Can't Find Your Business (And How to Fix It)">
-<meta property="og:description" content="45% of consumers now use AI to find local businesses. Here is exactly how ChatGPT, Gemini and Instagram decide who to recommend, and why your business is missing.">
-<meta property="og:url" content="https://ai.clauseandcode.com/blog/why-your-business-is-invisible-to-ai/">
-<meta property="og:image" content="https://ai.clauseandcode.com/assets/og/why-your-business-is-invisible-to-ai.png">
-<meta property="og:locale" content="en_US">
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Why ChatGPT Can't Find Your Business (And How to Fix It)">
-<meta name="twitter:description" content="45% of consumers now use AI to find local businesses. Here is exactly how ChatGPT, Gemini and Instagram decide who to recommend, and why your business is missing.">
-<meta name="twitter:image" content="https://ai.clauseandcode.com/assets/og/why-your-business-is-invisible-to-ai.png">
-
+<meta content="45% of consumers now use AI to find local businesses. Here is exactly how ChatGPT, Gemini and Instagram decide who to recommend, and why your business is missing." name="description"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="Clause &amp; Code" name="author"/>
+<link href="https://ai.clauseandcode.com/blog/why-your-business-is-invisible-to-ai/" rel="canonical"/><link href="https://ai.clauseandcode.com/blog/why-your-business-is-invisible-to-ai/" hreflang="en" rel="alternate"/><link href="https://ai.clauseandcode.com/fr/blog/why-your-business-is-invisible-to-ai/" hreflang="fr" rel="alternate"/><link href="https://ai.clauseandcode.com/ar/blog/why-your-business-is-invisible-to-ai/" hreflang="ar" rel="alternate"/><link href="https://ai.clauseandcode.com/blog/why-your-business-is-invisible-to-ai/" hreflang="x-default" rel="alternate"/>
+<link href="/assets/favicon.png" rel="icon" type="image/png"/>
+<link href="/assets/favicon.png" rel="apple-touch-icon"/>
+<meta content="article" property="og:type"/>
+<meta content="Clause &amp; Code" property="og:site_name"/>
+<meta content="Why ChatGPT Can't Find Your Business (And How to Fix It)" property="og:title"/>
+<meta content="45% of consumers now use AI to find local businesses. Here is exactly how ChatGPT, Gemini and Instagram decide who to recommend, and why your business is missing." property="og:description"/>
+<meta content="https://ai.clauseandcode.com/blog/why-your-business-is-invisible-to-ai/" property="og:url"/>
+<meta content="https://ai.clauseandcode.com/assets/og/why-your-business-is-invisible-to-ai.png" property="og:image"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Why ChatGPT Can't Find Your Business (And How to Fix It)" name="twitter:title"/>
+<meta content="45% of consumers now use AI to find local businesses. Here is exactly how ChatGPT, Gemini and Instagram decide who to recommend, and why your business is missing." name="twitter:description"/>
+<meta content="https://ai.clauseandcode.com/assets/og/why-your-business-is-invisible-to-ai.png" name="twitter:image"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -97,220 +94,197 @@
   ]
 }
 </script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=19">
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="/css/style.css?v=19" rel="stylesheet"/>
 </head>
 <body>
-  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
-  <canvas class="sparkle-canvas" id="sparkleCanvas" aria-hidden="true"></canvas>
+<div aria-hidden="true" class="cursor-ring" id="cursorRing"></div>
+<canvas aria-hidden="true" class="sparkle-canvas" id="sparkleCanvas"></canvas>
+<header class="site-nav" id="siteNav">
+<div class="inner">
+<a aria-label="Clause &amp; Code home" class="brand brand-badge" href="/">
+<img alt="Clause &amp; Code" src="/assets/logo-full.png"/>
+</a>
 
-  <header class="site-nav" id="siteNav">
-    <div class="inner">
-      <a class="brand brand-badge" href="/" aria-label="Clause & Code home">
-        <img src="/assets/logo-full.png" alt="Clause &amp; Code">
-      </a>
-      <a class="pill-btn header-btn" href="/book-call/" data-book>Book a call →</a>
-    </div>
-  </header>
-
-  <main class="post-page">
-    <div class="post-shell">
-      <p class="blog-back"><a class="text-link" href="/blog/">← Back to blog</a></p>
-
-      <section class="post-hero island-card">
-        <span class="eyebrow">Discovery &amp; Awareness</span>
-        <h1>Why Your Business Is Invisible to ChatGPT, Gemini, and Instagram in 2026</h1>
-        <p class="post-byline">Clause &amp; Code <span class="dot"></span>July 23, 2026<span class="dot"></span>12 min read</p>
-      </section>
-
-      <article class="post-body island-card">
-        <p>Ask ChatGPT to recommend a business coach in Dubai. Ask Gemini for a consultant in your field. Then check whether your name appears.</p>
-        <p>For most service businesses it does not, and the reason is rarely quality. It is that AI assistants do not evaluate businesses the way you assume. They do not browse your website and form an opinion. They assemble an answer from whatever the wider internet has already established about you, and if that record is thin, you are not in the running.</p>
-        <p>This article explains the actual mechanism, why the usual advice misses it, and what to fix in what order. It is written by Clause &amp; Code, a UAE company that builds AI client systems for coaches, consultants and professional practices, and it reflects what we see repeatedly when we audit a business's AI presence before building one.</p>
-
-        <h2>This is no longer a marginal channel</h2>
-        <p>The change happened faster than most marketing plans account for.</p>
-        <ol>
-          <li>According to BrightLocal's 2026 Local Consumer Review Survey, <strong>45 percent of consumers used AI tools such as ChatGPT, Gemini or Perplexity to find local business recommendations in the past year, up from 6 percent the year before.</strong></li>
-          <li>Adoption is highest among 30 to 44 year olds, reported at around 64 percent, which is the core buying demographic for most coaching, consulting and professional services.</li>
-          <li>Google reported that its AI Mode passed one billion monthly users, and AI Overviews now feed directly into conversational AI Mode.</li>
-          <li>The assistant market itself has fragmented. ChatGPT still leads, but Gemini, Claude, Copilot and Perplexity now hold meaningful share between them, which means being present in only one of them is a partial answer.</li>
-        </ol>
-        <p>The practical implication is uncomfortable. A meaningful share of your prospects are now forming a shortlist before they ever open a search engine, and they are forming it from a conversation you are not part of.</p>
-
-        <h2>How AI assistants actually decide who to recommend</h2>
-        <p>This is the part almost nobody explains correctly, and it changes what you should do.</p>
-        <p>An AI assistant answering "recommend a business coach in Dubai" is not consulting a directory of businesses. It is doing something closer to research: pulling from a search index, reading pages it can reach, and synthesising an answer from sources that corroborate each other.</p>
-        <p>Reporting on how ChatGPT handles local queries indicates it draws on Bing indexed web results, plus sources such as Foursquare, Yelp, the Better Business Bureau, industry directories, and a crawl of your own website. Notably, it does not appear to have direct access to Google reviews. Gemini, sitting inside Google's ecosystem, can use Google's own local data more directly.</p>
-        <p>Three consequences follow, and each one contradicts common advice.</p>
-        <ol>
-          <li><strong>Being invisible on Bing is a real problem, not a trivia point.</strong> Most businesses submit their site to Google Search Console and stop. If Bing has not indexed you, the most used assistant in the world has very little to read.</li>
-          <li><strong>Your Google reviews are not the whole story.</strong> They matter, particularly for Gemini and for Google's own AI surfaces, but treating a Google Business Profile as your complete AI visibility plan leaves the largest assistant working from other sources.</li>
-          <li><strong>Corroboration beats claims.</strong> An assistant will not recommend a business on the strength of that business asserting it is excellent. It looks for the same entity appearing consistently across independent sources. One website saying you are good is a claim. Six sources agreeing you exist, where you are, and what you do, is evidence.</li>
-        </ol>
-
-        <h2>The five reasons a business ends up invisible</h2>
-        <p>When Clause &amp; Code audits a business before building its AI system, the same five failures come up almost every time.</p>
-
-        <h3>1. Your website is not indexed, or barely</h3>
-        <p>If a page is not in a search index, it effectively does not exist for any assistant that relies on search. New sites and new subdomains commonly sit unindexed for weeks unless someone actively submits them. This is the most common single cause we find, and it is also the fastest to fix.</p>
-        <p><strong>Fix:</strong> <a href="https://search.google.com/search-console/about" target="_blank" rel="noopener noreferrer">Google Search Console</a> and <a href="https://www.bing.com/webmasters/about" target="_blank" rel="noopener noreferrer">Bing Webmaster Tools</a>, both. Submit a sitemap in each. Request indexing manually for your key pages. Verify that the text of your page appears in the raw HTML rather than being drawn in by JavaScript after the fact, because a crawler that cannot read your content cannot quote it.</p>
-
-        <h3>2. Your business is not a recognisable entity</h3>
-        <p>Ask yourself whether a machine reading your website could state, without inference, the legal name of your company, the city and country it operates from, the services it sells, and who runs it.</p>
-        <p>For most service businesses the answer is no. There is a logo, some warm copy, and a contact form. That is a brand to a human and an unresolvable blur to a machine.</p>
-        <p><strong>Fix:</strong> state the facts explicitly, in text and in <a href="/blog/ai-optimized-landing-pages/">structured data</a>. Organization and ProfessionalService schema with your legal name, address, phone and links to your verified profiles. Consistent name, address and phone details everywhere you appear. An About page with real names and credentials. Clause &amp; Code, for example, is a company registered at SRTIP in Sharjah, UAE, and stating it that plainly is not modesty lost, it is entity resolution gained.</p>
-
-        <h3>3. Your content is not structured for extraction</h3>
-        <p>Assistants quote content that answers a question completely in a small, self contained block. Most business websites are written as a flowing pitch, which reads well and extracts badly.</p>
-        <p><strong>Fix:</strong> headings phrased as the questions people actually ask, answers given in the first sentence beneath them, and a real FAQ section marked up with FAQPage schema. Write each answer so it still makes sense quoted alone, with no surrounding context. See our guide on <a href="/blog/ai-optimized-landing-pages/">building pages built for extraction</a>.</p>
-
-        <h3>4. You exist in only one place on the internet</h3>
-        <p>A single website with no directory listings, no reviews, no third party mentions and no social profiles gives an assistant exactly one source. Assistants weight corroborated information heavily, because a single unverified source is a risk they are built to avoid.</p>
-        <p><strong>Fix:</strong> claim and complete your <a href="https://www.google.com/business/" target="_blank" rel="noopener noreferrer">Google Business Profile</a>, get listed in credible directories relevant to your country and industry, complete your LinkedIn company page properly, and earn genuine mentions through guest content, podcasts, partnerships and client sites. Ask every satisfied client for a review. Reviews are the highest leverage trust asset available to a small service business, and most never ask.</p>
-
-        <h3>5. You have no presence inside the assistants themselves</h3>
-        <p>Everything above concerns being found. This point concerns being useful once you are.</p>
-        <p>You can publish your own assistant inside these platforms: a <a href="/blog/custom-gpt-lead-magnet-guide/">custom GPT</a> on ChatGPT, a Gem on Google Gemini, and an AI trained on your content answering your <a href="/blog/instagram-meta-ai-lead-magnet/">Instagram DMs</a> through Meta AI. These do not make strangers discover you. They do something different and equally valuable: when someone who already knows your name goes looking, or when a follower messages at midnight, there is something intelligent there, trained on your expertise, that answers and routes them to your booking.</p>
-        <p>This is the layer Clause &amp; Code builds as a single connected system, and it is the piece most businesses have not touched at all.</p>
-
-        <h2>The mistake almost every provider makes</h2>
-        <p>Two claims circulate in this market and both are wrong.</p>
-        <p><strong>"Publish a custom GPT and ChatGPT will recommend you."</strong> It will not. A published GPT is a tool you distribute to your own audience. It does not enter the assistant's recommendation logic.</p>
-        <p><strong>"Add schema and you will appear in AI answers."</strong> Structured data makes you readable, not recommendable. Readability is necessary and not sufficient. Without corroboration across sources, a perfectly marked up page still loses to a competitor with fifty reviews and eight directory listings.</p>
-        <p>Anyone guaranteeing you placement inside AI answers is overselling. Nobody controls those outputs. What can be controlled is whether you are indexed, legible, corroborated and present. Businesses that get all four right are the ones that show up. We tell prospects this before they hire us, because the alternative is selling a promise the technology does not support.</p>
-
-        <h2>The order to fix it in</h2>
-        <p>Sequence matters more than effort here. Doing item five before item one produces nothing.</p>
-        <ol>
-          <li><strong>Get indexed.</strong> Google Search Console and Bing Webmaster Tools, sitemaps submitted, indexing requested. Days, not weeks.</li>
-          <li><strong>Become an entity.</strong> Schema markup, explicit business facts, real names, real address, consistent details everywhere.</li>
-          <li><strong>Restructure for extraction.</strong> Question based headings, direct answers, FAQ block with schema.</li>
-          <li><strong>Build corroboration.</strong> Google Business Profile, directory listings, reviews, LinkedIn, mentions. This is the slowest and the most durable.</li>
-          <li><strong>Publish your assistants and connect them.</strong> Custom GPT, Gemini Gem, Instagram AI, all routing to your booking so the attention converts.</li>
-        </ol>
-        <p>Steps one to three are a few days of focused work. Step four compounds over months. Step five is what turns visibility into bookings, which is why doing it without the first four is the most common wasted effort we see.</p>
-
-        <h2>What this looks like when it is done properly</h2>
-        <p>A business that has completed all five has a specific shape. Its pages are indexed in both major search indexes. A machine reading it can state the company name, location, services and prices without guessing. Its key pages answer real questions in extractable blocks. It appears consistently across its own site, a Google Business Profile, several directories and a handful of independent mentions, with reviews accumulating. And it has its own AI assistants, live on ChatGPT, Gemini and Instagram, each one trained on its expertise and each one routing conversations to a booking page.</p>
-        <p>That combination is what Clause &amp; Code installs as one connected system rather than five separate projects, because the pieces only work together. An assistant with no routing collects nothing. A structured website with no corroboration ranks nowhere. Reviews with no capture flow produce enquiries that die in an inbox.</p>
-
-        <h2>Next step</h2>
-        <p>If you want to know where your business currently stands, the fastest version is to open ChatGPT, Gemini and Perplexity and ask each one to recommend a business like yours in your city. Whatever comes back is your real baseline.</p>
-        <p>If you would rather have it built than diagnosed, that is what we do. Clause &amp; Code installs a complete AI client system for coaches, consultants and professional practices: an AI readable landing page, your own custom GPT, your Gemini Gem, Meta AI answering your Instagram DMs, and the routing that connects all of it to your booking. Fixed price, installed in days.</p>
-        <p><a href="/#install">See what is included</a> or <a href="/#contact">book an intro call</a>.</p>
-      </article>
-
-      <section class="post-related island-card">
-        <h3>About Clause &amp; Code</h3>
-        <p>Clause &amp; Code is a UAE company registered at Sharjah Research Technology and Innovation Park (SRTIP), Sharjah, United Arab Emirates. We build operational and AI systems for businesses, including the AI Ecosystem, a complete client acquisition system for coaches, consultants and professional practices, installed in days at a fixed price. Serving clients across the UAE and the wider GCC.</p>
-      </section>
-
-      <div class="faq-list">
-        <details class="faq-item island-card">
-          <summary><span>Why doesn't ChatGPT know about my business?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>Most commonly because your website is not indexed in the search index ChatGPT draws on, your business is not clearly identifiable as an entity with a name, location and services stated in machine readable form, and there are few or no independent sources corroborating that you exist. AI assistants assemble answers from corroborated public information, so a business with a single unindexed website has almost nothing for them to work with.</p>
-          </div>
-        </details>
-        <details class="faq-item island-card">
-          <summary><span>How do AI assistants decide which businesses to recommend?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>They synthesise from sources they can reach, typically a web search index plus directories, review platforms and the business's own site. Reporting indicates ChatGPT draws on Bing indexed results along with sources such as Foursquare, Yelp, the Better Business Bureau and industry directories, while Gemini can use Google's own local data more directly. Consistency across multiple independent sources matters more than the quality of any single page.</p>
-          </div>
-        </details>
-        <details class="faq-item island-card">
-          <summary><span>Does ChatGPT use my Google reviews?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>Not directly, based on current reporting. It may encounter Google ratings when another page republishes them. Google reviews remain important, particularly for Gemini and Google's AI surfaces, but they should not be treated as a complete AI visibility strategy.</p>
-          </div>
-        </details>
-        <details class="faq-item island-card">
-          <summary><span>Will publishing a custom GPT make my business appear in ChatGPT recommendations?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>No. A custom GPT is a tool you share with your own audience. It does not influence which businesses the assistant recommends to strangers. It is valuable for converting attention you already have, not for creating it.</p>
-          </div>
-        </details>
-        <details class="faq-item island-card">
-          <summary><span>How long does it take to become visible to AI assistants?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>Indexing can happen within days of submission. Structural and schema work takes a few days. Corroboration through listings, reviews and mentions builds over months. Expect early movement in weeks and meaningful presence over a quarter, and treat any promise faster than that with suspicion.</p>
-          </div>
-        </details>
-        <details class="faq-item island-card">
-          <summary><span>Is AI visibility different from SEO?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>It overlaps and is not identical. Traditional SEO optimises for ranked links. Generative engine optimisation optimises for being quoted inside an answer, which rewards clear definitions, self contained answers, structured data, explicit facts such as pricing and location, and corroboration across sources. A site can rank respectably and still never be cited.</p>
-          </div>
-        </details>
-        <details class="faq-item island-card">
-          <summary><span>Can a small business compete with larger companies for AI visibility?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>Yes, and often more easily than in traditional search. Assistants answering specific local questions favour clarity and corroboration over domain size. A small, well structured, well reviewed, clearly located business frequently beats a large vague one on a query such as "AI setup for coaches in Dubai."</p>
-          </div>
-        </details>
-        <details class="faq-item island-card">
-          <summary><span>What is the first thing I should do?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>Check whether <a href="/blog/ai-discoverability-checklist/">your site is indexed</a> at all, in both Google and Bing. Everything else is wasted until it is.</p>
-          </div>
-        </details>
-      </div>
-
-      <section class="post-cta island-card">
-        <p>Want us to run this audit on your business directly?</p>
-        <a href="/book-call/" class="pill-btn" data-book>Book an intro call →</a>
-      </section>
-
-      <section class="post-related island-card">
-        <h3>Related reading</h3>
-        <ul>
-          <li><a class="text-link" href="/blog/getting-found-and-booked-by-ai/">The Ultimate Guide to Getting Found and Booked by AI in 2026</a></li>
-          <li><a class="text-link" href="/blog/ai-discoverability-checklist/">AI Discoverability Checklist &amp; Self-Audit</a></li>
-          <li><a class="text-link" href="/blog/custom-gpt-lead-magnet-guide/">How to Build a Custom GPT Lead Magnet That Works 24/7 in Your Exact Voice</a></li>
-          <li><a class="text-link" href="/blog/instagram-meta-ai-lead-magnet/">Instagram Meta AI as a Lead Magnet</a></li>
-          <li><a class="text-link" href="/blog/">See all posts</a></li>
-        </ul>
-      </section>
-    </div>
-
-    <footer class="site-footer">
-      <div class="footer-main">
-        <div class="footer-logo-col">
-          <a class="footer-brand footer-brand-badge" href="/" aria-label="Clause & Code home">
-            <img src="/assets/logo-horizontal.png" alt="Clause &amp; Code">
-          </a>
-        </div>
-        <div class="footer-links">
-          <a class="text-link" href="/blog/">Blog</a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p class="footer-copy">© 2026 Clause &amp; Code. All rights reserved.</p>
-        <p class="footer-tag">Product of Clause &amp; Code</p>
-      </div>
-    </footer>
-  </main>
-
-  <script src="/js/main.js?v=18"></script>
+<div class="nav-right"><div aria-label="Language" class="lang-switch header-lang" id="langSwitch" role="group"><a class="lang-opt is-active" data-lang="en" href="https://ai.clauseandcode.com/blog/why-your-business-is-invisible-to-ai/">EN</a><a class="lang-opt" data-lang="ar" href="https://ai.clauseandcode.com/ar/blog/why-your-business-is-invisible-to-ai/">ع</a><a class="lang-opt" data-lang="fr" href="https://ai.clauseandcode.com/fr/blog/why-your-business-is-invisible-to-ai/">FR</a></div><a class="pill-btn header-btn" data-book="" href="/book-call/">Book a call →</a></div></div>
+</header>
+<main class="post-page">
+<div class="post-shell">
+<p class="blog-back"><a class="text-link" href="/blog/">← Back to blog</a></p>
+<section class="post-hero island-card">
+<span class="eyebrow">Discovery &amp; Awareness</span>
+<h1>Why Your Business Is Invisible to ChatGPT, Gemini, and Instagram in 2026</h1>
+<p class="post-byline">Clause &amp; Code <span class="dot"></span>July 23, 2026<span class="dot"></span>12 min read</p>
+</section>
+<article class="post-body island-card">
+<p>Ask ChatGPT to recommend a business coach in Dubai. Ask Gemini for a consultant in your field. Then check whether your name appears.</p>
+<p>For most service businesses it does not, and the reason is rarely quality. It is that AI assistants do not evaluate businesses the way you assume. They do not browse your website and form an opinion. They assemble an answer from whatever the wider internet has already established about you, and if that record is thin, you are not in the running.</p>
+<p>This article explains the actual mechanism, why the usual advice misses it, and what to fix in what order. It is written by Clause &amp; Code, a UAE company that builds AI client systems for coaches, consultants and professional practices, and it reflects what we see repeatedly when we audit a business's AI presence before building one.</p>
+<h2>This is no longer a marginal channel</h2>
+<p>The change happened faster than most marketing plans account for.</p>
+<ol>
+<li>According to BrightLocal's 2026 Local Consumer Review Survey, <strong>45 percent of consumers used AI tools such as ChatGPT, Gemini or Perplexity to find local business recommendations in the past year, up from 6 percent the year before.</strong></li>
+<li>Adoption is highest among 30 to 44 year olds, reported at around 64 percent, which is the core buying demographic for most coaching, consulting and professional services.</li>
+<li>Google reported that its AI Mode passed one billion monthly users, and AI Overviews now feed directly into conversational AI Mode.</li>
+<li>The assistant market itself has fragmented. ChatGPT still leads, but Gemini, Claude, Copilot and Perplexity now hold meaningful share between them, which means being present in only one of them is a partial answer.</li>
+</ol>
+<p>The practical implication is uncomfortable. A meaningful share of your prospects are now forming a shortlist before they ever open a search engine, and they are forming it from a conversation you are not part of.</p>
+<h2>How AI assistants actually decide who to recommend</h2>
+<p>This is the part almost nobody explains correctly, and it changes what you should do.</p>
+<p>An AI assistant answering "recommend a business coach in Dubai" is not consulting a directory of businesses. It is doing something closer to research: pulling from a search index, reading pages it can reach, and synthesising an answer from sources that corroborate each other.</p>
+<p>Reporting on how ChatGPT handles local queries indicates it draws on Bing indexed web results, plus sources such as Foursquare, Yelp, the Better Business Bureau, industry directories, and a crawl of your own website. Notably, it does not appear to have direct access to Google reviews. Gemini, sitting inside Google's ecosystem, can use Google's own local data more directly.</p>
+<p>Three consequences follow, and each one contradicts common advice.</p>
+<ol>
+<li><strong>Being invisible on Bing is a real problem, not a trivia point.</strong> Most businesses submit their site to Google Search Console and stop. If Bing has not indexed you, the most used assistant in the world has very little to read.</li>
+<li><strong>Your Google reviews are not the whole story.</strong> They matter, particularly for Gemini and for Google's own AI surfaces, but treating a Google Business Profile as your complete AI visibility plan leaves the largest assistant working from other sources.</li>
+<li><strong>Corroboration beats claims.</strong> An assistant will not recommend a business on the strength of that business asserting it is excellent. It looks for the same entity appearing consistently across independent sources. One website saying you are good is a claim. Six sources agreeing you exist, where you are, and what you do, is evidence.</li>
+</ol>
+<h2>The five reasons a business ends up invisible</h2>
+<p>When Clause &amp; Code audits a business before building its AI system, the same five failures come up almost every time.</p>
+<h3>1. Your website is not indexed, or barely</h3>
+<p>If a page is not in a search index, it effectively does not exist for any assistant that relies on search. New sites and new subdomains commonly sit unindexed for weeks unless someone actively submits them. This is the most common single cause we find, and it is also the fastest to fix.</p>
+<p><strong>Fix:</strong> <a href="https://search.google.com/search-console/about" rel="noopener noreferrer" target="_blank">Google Search Console</a> and <a href="https://www.bing.com/webmasters/about" rel="noopener noreferrer" target="_blank">Bing Webmaster Tools</a>, both. Submit a sitemap in each. Request indexing manually for your key pages. Verify that the text of your page appears in the raw HTML rather than being drawn in by JavaScript after the fact, because a crawler that cannot read your content cannot quote it.</p>
+<h3>2. Your business is not a recognisable entity</h3>
+<p>Ask yourself whether a machine reading your website could state, without inference, the legal name of your company, the city and country it operates from, the services it sells, and who runs it.</p>
+<p>For most service businesses the answer is no. There is a logo, some warm copy, and a contact form. That is a brand to a human and an unresolvable blur to a machine.</p>
+<p><strong>Fix:</strong> state the facts explicitly, in text and in <a href="/blog/ai-optimized-landing-pages/">structured data</a>. Organization and ProfessionalService schema with your legal name, address, phone and links to your verified profiles. Consistent name, address and phone details everywhere you appear. An About page with real names and credentials. Clause &amp; Code, for example, is a company registered at SRTIP in Sharjah, UAE, and stating it that plainly is not modesty lost, it is entity resolution gained.</p>
+<h3>3. Your content is not structured for extraction</h3>
+<p>Assistants quote content that answers a question completely in a small, self contained block. Most business websites are written as a flowing pitch, which reads well and extracts badly.</p>
+<p><strong>Fix:</strong> headings phrased as the questions people actually ask, answers given in the first sentence beneath them, and a real FAQ section marked up with FAQPage schema. Write each answer so it still makes sense quoted alone, with no surrounding context. See our guide on <a href="/blog/ai-optimized-landing-pages/">building pages built for extraction</a>.</p>
+<h3>4. You exist in only one place on the internet</h3>
+<p>A single website with no directory listings, no reviews, no third party mentions and no social profiles gives an assistant exactly one source. Assistants weight corroborated information heavily, because a single unverified source is a risk they are built to avoid.</p>
+<p><strong>Fix:</strong> claim and complete your <a href="https://www.google.com/business/" rel="noopener noreferrer" target="_blank">Google Business Profile</a>, get listed in credible directories relevant to your country and industry, complete your LinkedIn company page properly, and earn genuine mentions through guest content, podcasts, partnerships and client sites. Ask every satisfied client for a review. Reviews are the highest leverage trust asset available to a small service business, and most never ask.</p>
+<h3>5. You have no presence inside the assistants themselves</h3>
+<p>Everything above concerns being found. This point concerns being useful once you are.</p>
+<p>You can publish your own assistant inside these platforms: a <a href="/blog/custom-gpt-lead-magnet-guide/">custom GPT</a> on ChatGPT, a Gem on Google Gemini, and an AI trained on your content answering your <a href="/blog/instagram-meta-ai-lead-magnet/">Instagram DMs</a> through Meta AI. These do not make strangers discover you. They do something different and equally valuable: when someone who already knows your name goes looking, or when a follower messages at midnight, there is something intelligent there, trained on your expertise, that answers and routes them to your booking.</p>
+<p>This is the layer Clause &amp; Code builds as a single connected system, and it is the piece most businesses have not touched at all.</p>
+<h2>The mistake almost every provider makes</h2>
+<p>Two claims circulate in this market and both are wrong.</p>
+<p><strong>"Publish a custom GPT and ChatGPT will recommend you."</strong> It will not. A published GPT is a tool you distribute to your own audience. It does not enter the assistant's recommendation logic.</p>
+<p><strong>"Add schema and you will appear in AI answers."</strong> Structured data makes you readable, not recommendable. Readability is necessary and not sufficient. Without corroboration across sources, a perfectly marked up page still loses to a competitor with fifty reviews and eight directory listings.</p>
+<p>Anyone guaranteeing you placement inside AI answers is overselling. Nobody controls those outputs. What can be controlled is whether you are indexed, legible, corroborated and present. Businesses that get all four right are the ones that show up. We tell prospects this before they hire us, because the alternative is selling a promise the technology does not support.</p>
+<h2>The order to fix it in</h2>
+<p>Sequence matters more than effort here. Doing item five before item one produces nothing.</p>
+<ol>
+<li><strong>Get indexed.</strong> Google Search Console and Bing Webmaster Tools, sitemaps submitted, indexing requested. Days, not weeks.</li>
+<li><strong>Become an entity.</strong> Schema markup, explicit business facts, real names, real address, consistent details everywhere.</li>
+<li><strong>Restructure for extraction.</strong> Question based headings, direct answers, FAQ block with schema.</li>
+<li><strong>Build corroboration.</strong> Google Business Profile, directory listings, reviews, LinkedIn, mentions. This is the slowest and the most durable.</li>
+<li><strong>Publish your assistants and connect them.</strong> Custom GPT, Gemini Gem, Instagram AI, all routing to your booking so the attention converts.</li>
+</ol>
+<p>Steps one to three are a few days of focused work. Step four compounds over months. Step five is what turns visibility into bookings, which is why doing it without the first four is the most common wasted effort we see.</p>
+<h2>What this looks like when it is done properly</h2>
+<p>A business that has completed all five has a specific shape. Its pages are indexed in both major search indexes. A machine reading it can state the company name, location, services and prices without guessing. Its key pages answer real questions in extractable blocks. It appears consistently across its own site, a Google Business Profile, several directories and a handful of independent mentions, with reviews accumulating. And it has its own AI assistants, live on ChatGPT, Gemini and Instagram, each one trained on its expertise and each one routing conversations to a booking page.</p>
+<p>That combination is what Clause &amp; Code installs as one connected system rather than five separate projects, because the pieces only work together. An assistant with no routing collects nothing. A structured website with no corroboration ranks nowhere. Reviews with no capture flow produce enquiries that die in an inbox.</p>
+<h2>Next step</h2>
+<p>If you want to know where your business currently stands, the fastest version is to open ChatGPT, Gemini and Perplexity and ask each one to recommend a business like yours in your city. Whatever comes back is your real baseline.</p>
+<p>If you would rather have it built than diagnosed, that is what we do. Clause &amp; Code installs a complete AI client system for coaches, consultants and professional practices: an AI readable landing page, your own custom GPT, your Gemini Gem, Meta AI answering your Instagram DMs, and the routing that connects all of it to your booking. Fixed price, installed in days.</p>
+<p><a href="/#install">See what is included</a> or <a href="/#contact">book an intro call</a>.</p>
+</article>
+<section class="post-related island-card">
+<h3>About Clause &amp; Code</h3>
+<p>Clause &amp; Code is a UAE company registered at Sharjah Research Technology and Innovation Park (SRTIP), Sharjah, United Arab Emirates. We build operational and AI systems for businesses, including the AI Ecosystem, a complete client acquisition system for coaches, consultants and professional practices, installed in days at a fixed price. Serving clients across the UAE and the wider GCC.</p>
+</section>
+<div class="faq-list">
+<details class="faq-item island-card">
+<summary><span>Why doesn't ChatGPT know about my business?</span>
+<span aria-hidden="true" class="faq-icon"></span>
+</summary>
+<div class="faq-answer">
+<p>Most commonly because your website is not indexed in the search index ChatGPT draws on, your business is not clearly identifiable as an entity with a name, location and services stated in machine readable form, and there are few or no independent sources corroborating that you exist. AI assistants assemble answers from corroborated public information, so a business with a single unindexed website has almost nothing for them to work with.</p>
+</div>
+</details>
+<details class="faq-item island-card">
+<summary><span>How do AI assistants decide which businesses to recommend?</span>
+<span aria-hidden="true" class="faq-icon"></span>
+</summary>
+<div class="faq-answer">
+<p>They synthesise from sources they can reach, typically a web search index plus directories, review platforms and the business's own site. Reporting indicates ChatGPT draws on Bing indexed results along with sources such as Foursquare, Yelp, the Better Business Bureau and industry directories, while Gemini can use Google's own local data more directly. Consistency across multiple independent sources matters more than the quality of any single page.</p>
+</div>
+</details>
+<details class="faq-item island-card">
+<summary><span>Does ChatGPT use my Google reviews?</span>
+<span aria-hidden="true" class="faq-icon"></span>
+</summary>
+<div class="faq-answer">
+<p>Not directly, based on current reporting. It may encounter Google ratings when another page republishes them. Google reviews remain important, particularly for Gemini and Google's AI surfaces, but they should not be treated as a complete AI visibility strategy.</p>
+</div>
+</details>
+<details class="faq-item island-card">
+<summary><span>Will publishing a custom GPT make my business appear in ChatGPT recommendations?</span>
+<span aria-hidden="true" class="faq-icon"></span>
+</summary>
+<div class="faq-answer">
+<p>No. A custom GPT is a tool you share with your own audience. It does not influence which businesses the assistant recommends to strangers. It is valuable for converting attention you already have, not for creating it.</p>
+</div>
+</details>
+<details class="faq-item island-card">
+<summary><span>How long does it take to become visible to AI assistants?</span>
+<span aria-hidden="true" class="faq-icon"></span>
+</summary>
+<div class="faq-answer">
+<p>Indexing can happen within days of submission. Structural and schema work takes a few days. Corroboration through listings, reviews and mentions builds over months. Expect early movement in weeks and meaningful presence over a quarter, and treat any promise faster than that with suspicion.</p>
+</div>
+</details>
+<details class="faq-item island-card">
+<summary><span>Is AI visibility different from SEO?</span>
+<span aria-hidden="true" class="faq-icon"></span>
+</summary>
+<div class="faq-answer">
+<p>It overlaps and is not identical. Traditional SEO optimises for ranked links. Generative engine optimisation optimises for being quoted inside an answer, which rewards clear definitions, self contained answers, structured data, explicit facts such as pricing and location, and corroboration across sources. A site can rank respectably and still never be cited.</p>
+</div>
+</details>
+<details class="faq-item island-card">
+<summary><span>Can a small business compete with larger companies for AI visibility?</span>
+<span aria-hidden="true" class="faq-icon"></span>
+</summary>
+<div class="faq-answer">
+<p>Yes, and often more easily than in traditional search. Assistants answering specific local questions favour clarity and corroboration over domain size. A small, well structured, well reviewed, clearly located business frequently beats a large vague one on a query such as "AI setup for coaches in Dubai."</p>
+</div>
+</details>
+<details class="faq-item island-card">
+<summary><span>What is the first thing I should do?</span>
+<span aria-hidden="true" class="faq-icon"></span>
+</summary>
+<div class="faq-answer">
+<p>Check whether <a href="/blog/ai-discoverability-checklist/">your site is indexed</a> at all, in both Google and Bing. Everything else is wasted until it is.</p>
+</div>
+</details>
+</div>
+<section class="post-cta island-card">
+<p>Want us to run this audit on your business directly?</p>
+<a class="pill-btn" data-book="" href="/book-call/">Book an intro call →</a>
+</section>
+<section class="post-related island-card">
+<h3>Related reading</h3>
+<ul>
+<li><a class="text-link" href="/blog/getting-found-and-booked-by-ai/">The Ultimate Guide to Getting Found and Booked by AI in 2026</a></li>
+<li><a class="text-link" href="/blog/ai-discoverability-checklist/">AI Discoverability Checklist &amp; Self-Audit</a></li>
+<li><a class="text-link" href="/blog/custom-gpt-lead-magnet-guide/">How to Build a Custom GPT Lead Magnet That Works 24/7 in Your Exact Voice</a></li>
+<li><a class="text-link" href="/blog/instagram-meta-ai-lead-magnet/">Instagram Meta AI as a Lead Magnet</a></li>
+<li><a class="text-link" href="/blog/">See all posts</a></li>
+</ul>
+</section>
+</div>
+<footer class="site-footer">
+<div class="footer-main">
+<div class="footer-logo-col">
+<a aria-label="Clause &amp; Code home" class="footer-brand footer-brand-badge" href="/">
+<img alt="Clause &amp; Code" src="/assets/logo-horizontal.png"/>
+</a>
+</div>
+<div class="footer-links">
+<a class="text-link" href="/blog/">Blog</a>
+</div>
+</div>
+<div class="footer-bottom">
+<p class="footer-copy">© 2026 Clause &amp; Code. All rights reserved.</p>
+<p class="footer-tag">Product of Clause &amp; Code</p>
+</div>
+</footer>
+</main>
+<script src="/js/main.js?v=18"></script>
 </body>
 </html>
