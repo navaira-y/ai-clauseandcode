@@ -242,7 +242,7 @@ document.addEventListener('DOMContentLoaded', () => {
       entries.forEach((e) => {
         if (e.isIntersecting) { e.target.classList.add('is-in'); obs.unobserve(e.target); }
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.07 });
+    }, { rootMargin: '600px 0px -8% 0px', threshold: 0.07 });
     revealEls.forEach((el) => revealIO.observe(el));
   } else {
     revealEls.forEach((el) => el.classList.add('is-in'));

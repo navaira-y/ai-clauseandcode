@@ -1432,7 +1432,8 @@ section { padding: 104px 0; }
   .hero-card { min-height: 0; }
 
   /* copy stacks first, video below */
-  .hero-copy { order: 1; padding: 64px 48px 32px; }
+  .hero-copy { order: 1; padding: 64px 48px 32px; text-align: center; }
+  .hero-kicker, .hero-copy h1, .hero-copy p.lede { margin-left: auto; margin-right: auto; }
   .hero-visual { order: 2; min-height: 0; padding: 0 48px 52px; }
 
   /* video: centered, generous width */
