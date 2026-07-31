@@ -355,7 +355,7 @@ section { padding: 104px 0; }
 .hero-copy h1 {
   font-size: clamp(34px, 3.4vw, 52px);
   line-height: 1.05;
-  max-width: 15ch;
+  max-width: 26ch;
   margin-bottom: 24px;
 }
 
