@@ -1,6 +1,6 @@
 # Clause & Code
 
-> Clause & Code installs a complete AI client system — called the "AI Client Engine" — for coaches, consultants, aesthetic clinics, lawyers, doctors, and professional practices or firms. The system includes an AI-ready landing page, a custom AI assistant on ChatGPT, a Gemini Gem, Meta AI on Instagram DMs, and connected booking, all linked together and live in 5 working days.
+> Clause & Code builds AI lead magnets and AI discoverability systems, installed as one complete system called the "AI Client Engine," for coaches, consultants, aesthetic clinics, lawyers, doctors, and professional practices or firms. The system includes an AI-ready landing page, a custom AI assistant on ChatGPT, a Gemini Gem, Meta AI on Instagram DMs, and connected booking, all linked together and live in 5 working days.
 
 Clause & Code is based in Sharjah, UAE (SRTIP). The site is available in English, with French and Arabic language options.
 
@@ -45,7 +45,7 @@ Everything is linked together. The landing page is the hub. Every touchpoint (AI
 ## Frequently asked questions
 
 **What is the AI Client Engine?**
-A complete client system installed in 5 working days: an AI-ready landing page, your own AI on ChatGPT and Gemini, Meta AI on Instagram DMs, and connected booking — all wired together.
+Clause & Code's AI lead magnet and AI discoverability system: an AI-ready landing page, your own AI on ChatGPT and Gemini, Meta AI on Instagram DMs, and connected booking, all wired together and installed in 5 working days.
 
 **Do you build a custom GPT for coaches and consultants?**
 Yes. Every AI Client Engine includes a custom GPT built for coaches, consultants, lawyers and other professional practices, trained on their own services, methodology and writing samples.
