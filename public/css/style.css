@@ -301,20 +301,12 @@ section { padding: 104px 0; }
   display: grid;
   grid-template-columns: 1.02fr 0.98fr;
   align-items: stretch;
-  background:
-    radial-gradient(750px 380px at 18% 18%, rgba(255, 216, 103, 0.23), transparent 58%),
-    radial-gradient(780px 420px at 100% 0%, rgba(112, 197, 230, 0.24), transparent 58%),
-    linear-gradient(180deg, rgba(255,255,255,0.94) 0%, rgba(239,245,252,0.94) 100%);
+  /* Plain white so the white-background hero video blends into the card */
+  background: #fff;
 }
 
 .hero-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(500px 280px at 85% 74%, rgba(45, 109, 139, 0.08), transparent 65%),
-    radial-gradient(500px 240px at 10% 100%, rgba(227, 176, 55, 0.08), transparent 60%);
-  pointer-events: none;
+  content: none;
 }
 
 .hero-copy {
@@ -391,10 +383,12 @@ section { padding: 104px 0; }
   width: min(94%, 420px);
   aspect-ratio: 0.566 / 1;
   overflow: hidden;
-  border-radius: 34px;
-  border: 1px solid rgba(18, 49, 74, 0.14);
-  background: #0e1620;
-  box-shadow: 0 26px 60px rgba(13, 24, 34, 0.26), 0 6px 16px rgba(13, 24, 34, 0.12);
+  /* Frameless: no border, radius or shadow, and a white backing that matches
+     both the video's own white background and the hero card behind it. */
+  border-radius: 0;
+  border: 0;
+  background: #fff;
+  box-shadow: none;
 }
 
 .hero-video-shell video,
@@ -1354,18 +1348,9 @@ section { padding: 104px 0; }
 .nav-item:focus-visible { outline: 3px solid rgba(45, 109, 139, 0.55); outline-offset: 3px; }
 
 /* ---- Hero aurora ---- */
+/* Disabled: the hero card is plain white so the video blends seamlessly. */
 .hero-card::after {
-  content: "";
-  position: absolute; inset: -25%; z-index: 0;
-  pointer-events: none;
-  background:
-    radial-gradient(38% 42% at 22% 30%, rgba(112, 197, 230, 0.22), transparent 60%),
-    radial-gradient(36% 40% at 82% 20%, rgba(227, 176, 55, 0.18), transparent 60%);
-  animation: auroraDrift 22s ease-in-out infinite alternate;
-}
-@keyframes auroraDrift {
-  from { transform: translate3d(-2%, 0, 0) rotate(0deg) scale(1); }
-  to   { transform: translate3d(3%, -3%, 0) rotate(8deg) scale(1.12); }
+  content: none;
 }
 
 /* FAQ answer reveal */
@@ -1575,7 +1560,18 @@ section { padding: 104px 0; }
   /* hero */
   .hero-copy { padding: 36px 22px 20px; }
   .hero-visual { padding: 0 22px 36px; }
-  .hero-video-shell { width: min(74%, 220px); }
+
+  /* Stacked layout only: the video file carries ~8.8% empty white at the top,
+     which the old dark frame used to contain. Frameless, that void reads as a
+     gap between the CTAs and the artwork. Shorten the shell by exactly that
+     amount and anchor the video to the bottom, so `object-fit: cover` trims the
+     empty strip and the artwork starts right under the CTAs. Nothing of the
+     picture is lost and the box stays clear of the buttons. */
+  .hero-video-shell {
+    width: min(74%, 220px);
+    aspect-ratio: 0.566 / 0.9116;
+  }
+  .hero-video-shell video { object-position: center bottom; }
   .hero-strip { gap: 10px; padding: 6px 16px 12px; }
   .hero-strip span { font-size: 10px; padding: 8px 12px; }
   .hero-kicker { font-size: 13.5px; }
