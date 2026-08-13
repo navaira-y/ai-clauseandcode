@@ -46,7 +46,7 @@ body {
   cursor: auto;
 }
 img, video { max-width: 100%; display: block; }
-a { color: inherit; text-decoration: none; }
+a { color: inherit; text-decoration: none; cursor: pointer; }
 p { text-wrap: pretty; }
 h1, h2, h3 { text-wrap: balance; }
 
@@ -114,6 +114,7 @@ main { position: relative; padding-top: 8px; }
   box-shadow: 0 14px 30px rgba(227, 176, 55, 0.28);
   /* smooth slide-up only — no magnetic jitter */
   transition: transform 0.22s cubic-bezier(.22,.61,.36,1), box-shadow 0.22s ease;
+  cursor: pointer;
 }
 .pill-btn:hover {
   transform: translateY(-3px);
@@ -146,6 +147,7 @@ main { position: relative; padding-top: 8px; }
   padding-bottom: 3px;
   border-bottom: 1px solid rgba(25, 75, 103, 0.18);
   transition: border-color 0.18s ease;
+  cursor: pointer;
 }
 .text-link:hover { border-color: rgba(25, 75, 103, 0.42); }
 
@@ -168,7 +170,6 @@ main { position: relative; padding-top: 8px; }
 
 section { padding: 104px 0; }
 
-/* ---- Custom cursor ---- */
 
 /* ---- Nav ---- */
 .site-nav {
@@ -246,6 +247,7 @@ section { padding: 104px 0; }
   width: 42px; height: 42px;
   border: none;
   background: transparent;
+  cursor: pointer;
 }
 .nav-toggle span {
   display: block;
@@ -561,6 +563,7 @@ section { padding: 104px 0; }
   gap: 16px;
   padding: 0; margin: 0;
   background: none; border: none;
+  cursor: pointer;
   text-align: left;
   color: inherit;
 }
@@ -834,6 +837,7 @@ section { padding: 104px 0; }
 
 .faq-item summary {
   list-style: none;
+  cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -958,6 +962,7 @@ section { padding: 104px 0; }
   padding: 6px 11px;
   min-width: 34px;
   border-radius: 999px;
+  cursor: pointer;
   transition: background .2s ease, color .2s ease;
 }
 .lang-opt:hover { color: var(--ink); }
@@ -1224,6 +1229,7 @@ section { padding: 104px 0; }
   width: 40px; height: 40px; border: none; border-radius: 999px;
   background: rgba(255, 255, 255, 0.92);
   color: var(--ink); font-size: 26px; line-height: 1;
+  cursor: pointer;
   box-shadow: 0 2px 10px rgba(9, 24, 36, 0.18);
 }
 .cal-modal-close:hover { background: #fff; }
@@ -1244,6 +1250,7 @@ section { padding: 104px 0; }
   border: none; background: transparent; color: var(--ink-soft);
   border-radius: 999px; padding: 9px 20px;
   font-size: 14px; font-weight: 700; font-family: var(--sans);
+  cursor: pointer;
   transition: background .2s ease, color .2s ease;
 }
 .cal-lang:hover { color: var(--ink); }
@@ -1590,12 +1597,10 @@ section { padding: 104px 0; }
   .has-js .hero-video-shell,
   .has-js .flow-row { opacity: 1 !important; transform: none !important; }
   body { cursor: auto; }
-
 }
 
 @media (hover: none) {
   /* touch devices: restore normal cursor, hide custom */
   body { cursor: auto; }
   a, button { cursor: pointer; }
-
 }
