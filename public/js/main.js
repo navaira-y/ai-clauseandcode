@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
     overlay.setAttribute('aria-hidden', 'true');
     overlay.innerHTML = `
       <div class="cal-modal-backdrop" data-cal-close></div>
-      <div class="cal-modal-dialog" role="dialog" aria-modal="true" aria-label="Book an intro call">
+      <div class="cal-modal-dialog" role="dialog" aria-modal="true" aria-label="Book a call to scope it">
         <button class="cal-modal-close" type="button" aria-label="Close" data-cal-close>&times;</button>
         <div class="cal-modal-langs" role="tablist" aria-label="Booking language">
           <span class="cal-langs-label">🌐 Choose your language</span>
@@ -68,7 +68,7 @@ document.addEventListener('DOMContentLoaded', () => {
       body.innerHTML = '';
       const frame = document.createElement('iframe');
       frame.src = CAL_URLS[lang];
-      frame.title = lang === 'fr' ? 'Réserver un appel avec Clause & Code' : 'Book an intro call with Clause & Code';
+      frame.title = lang === 'fr' ? 'Réserver un appel de cadrage avec Clause & Code' : 'Book a call to scope it with Clause & Code';
       frame.loading = 'eager';
       body.appendChild(frame);
       langBtns.forEach((b) => {
