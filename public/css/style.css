@@ -1,5 +1,5 @@
 /* =========================================================
-   Clause & Code — AI Client Engine  v17
+   Clause & Code — AI discoverability  v17
    ========================================================= */
 
 :root {
@@ -1517,6 +1517,8 @@ section { padding: 104px 0; }
   .brand-badge img { height: 28px; }
   .nav-right { gap: 6px; }
   .pill-btn.header-btn { padding: 10px 16px; font-size: 13px; }
+  .site-nav .brand { flex-shrink: 0; }
+  .pill-btn.header-btn { text-align: center; line-height: 1.25; }
 
   /* section side padding (for sections that have their own padding-left/right) */
   .hero-section { padding: 12px 10px 0; }

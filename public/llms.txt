@@ -1,12 +1,12 @@
 # Clause & Code
 
-> Clause & Code builds AI lead magnets and AI discoverability systems, installed as one complete system called the "AI Client Engine," for coaches, consultants, aesthetic clinics, lawyers, doctors, and professional practices or firms. The system includes an AI-ready landing page, a custom AI assistant on ChatGPT, a Gemini Gem, Meta AI on Instagram DMs, and connected booking, all linked together and live in 5 working days.
+> Clause & Code sets up AI discoverability for any business or professional that people need to find and book: the business built to be found and recommended when people ask ChatGPT, Gemini or Google. The setup includes an AI-ready landing page, a custom AI assistant on ChatGPT, a Gemini Gem, Meta AI on Instagram DMs, and connected booking, all linked together and live in 5 working days.
 
 Clause & Code is based in Sharjah, UAE (SRTIP). The site is available in English, with French and Arabic language options.
 
-## The product: AI Client Engine
+## The service: AI discoverability
 
-The AI Client Engine is a five-part system installed in 5 working days:
+AI discoverability is a five-part setup, live in 5 working days from the day Clause & Code receives the client's materials:
 
 1. **AI-ready landing page** — Written and structured so AI answer engines (ChatGPT, Gemini, Google AI Overviews, Perplexity) can read it and surface the business accurately when someone searches for what the client does.
 
@@ -22,13 +22,7 @@ Everything is linked together. The landing page is the hub. Every touchpoint (AI
 
 ## Who it is for
 
-- Coaches and life coaches
-- Business consultants
-- Solo experts and freelancers
-- Aesthetic clinics and beauty professionals
-- Lawyers and legal practices
-- Doctors and healthcare professionals
-- Any professional practice or firm that gets attention on social media or AI platforms but loses enquiries in DMs and inboxes
+Any business or professional that people need to find and book: anyone who gets attention on social media or AI platforms but loses enquiries in DMs and inboxes.
 
 ## What is included in the handover
 
@@ -40,18 +34,18 @@ Everything is linked together. The landing page is the hub. Every touchpoint (AI
 
 ## Timeline
 
-5 working days from the day Clause & Code receives the client's materials. The intake checklist is sent first so the build never waits on missing information.
+Live in 5 working days from the day Clause & Code receives the client's materials. The intake checklist is sent first so the build never waits on missing information.
 
 ## Frequently asked questions
 
-**What is the AI Client Engine?**
-Clause & Code's AI lead magnet and AI discoverability system: an AI-ready landing page, your own AI on ChatGPT and Gemini, Meta AI on Instagram DMs, and connected booking, all wired together and installed in 5 working days.
+**What does the AI discoverability setup include?**
+An AI-ready landing page, your own AI on ChatGPT and Gemini, Meta AI on Instagram DMs, and connected booking, all wired together, built to be found and recommended when people ask ChatGPT, Gemini or Google. Live in 5 working days.
 
-**Do you build a custom GPT for coaches and consultants?**
-Yes. Every AI Client Engine includes a custom GPT built for coaches, consultants, lawyers and other professional practices, trained on their own services, methodology and writing samples.
+**Do you build a custom GPT for my business?**
+Yes. Every setup includes a custom GPT trained on the business's own services, methodology and writing samples.
 
 **Can you set up an AI assistant to answer Instagram DMs automatically?**
-Yes. The AI Client Engine includes a Meta AI assistant that answers Instagram DM questions instantly and routes the conversation to booking or contact.
+Yes. Every setup includes a Meta AI assistant that answers Instagram DM questions instantly and routes the conversation to booking or contact.
 
 **Will people find me on ChatGPT and Gemini?**
 Your assistants live on ChatGPT and Gemini as your own shareable AI. Your landing page is structured the way AI engines read content. No provider can guarantee placement inside AI answers — what Clause & Code guarantees is that when people reach you on any of these platforms, something built on your expertise responds and routes them to your booking.
@@ -71,7 +65,7 @@ It is trained on the client's own material: services, methodology, writing sampl
 ## Key pages
 
 - [Homepage — full overview](https://ai.clauseandcode.com/): What is included, how the system works, timeline, FAQ.
-- [Book an intro call](https://ai.clauseandcode.com/book-call/): Schedule directly on the calendar.
+- [Book a call to scope it](https://ai.clauseandcode.com/book-call/): Schedule directly on the calendar.
 - [Contact](https://ai.clauseandcode.com/contact/): Email, phone, and location.
 
 ## Blog
