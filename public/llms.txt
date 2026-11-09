@@ -1,8 +1,8 @@
 # Clause & Code
 
-> Clause & Code sets up AI discoverability for any business or professional that people need to find and book: the business built to be found and recommended when people ask ChatGPT, Gemini or Google. The setup includes an AI-ready landing page, a custom AI assistant on ChatGPT, a Gemini Gem, Meta AI on Instagram DMs, and connected booking, all linked together and live in 5 working days.
+> Clause & Code sets up AI discoverability for any business or professional that people need to find and book: the business built to be found when people ask ChatGPT, Gemini or Google. The setup includes an AI-ready landing page, a custom AI assistant on ChatGPT, a Gemini Gem, Meta AI on Instagram DMs, and connected booking, all linked together and live in 5 working days.
 
-Clause & Code is based in Sharjah, UAE (SRTIP). The site is available in English, with French and Arabic language options.
+Clause & Code is based in the UAE and works with businesses worldwide. The site is available in English, with French and Arabic language options.
 
 ## The service: AI discoverability
 
@@ -39,7 +39,7 @@ Live in 5 working days from the day Clause & Code receives the client's material
 ## Frequently asked questions
 
 **What does the AI discoverability setup include?**
-An AI-ready landing page, your own AI on ChatGPT and Gemini, Meta AI on Instagram DMs, and connected booking, all wired together, built to be found and recommended when people ask ChatGPT, Gemini or Google. Live in 5 working days.
+An AI-ready landing page, your own AI on ChatGPT and Gemini, Meta AI on Instagram DMs, and connected booking, all wired together, built to be found when people ask ChatGPT, Gemini or Google. Live in 5 working days.
 
 **Do you build a custom GPT for my business?**
 Yes. Every setup includes a custom GPT trained on the business's own services, methodology and writing samples.
@@ -90,5 +90,5 @@ The full site (homepage, blog, contact, booking) is also published in French at 
 
 - Email: support@clauseandcode.com
 - Phone: +971 50 971 8796
-- Location: SRTIP, Sharjah, UAE
+- Location: UAE
 - Website: https://ai.clauseandcode.com/
