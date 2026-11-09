@@ -2,7 +2,7 @@
 
 > Clause & Code sets up AI discoverability for any business or professional that people need to find and book: the business built to be found when people ask ChatGPT, Gemini or Google. The setup includes an AI-ready landing page, a custom AI assistant on ChatGPT, a Gemini Gem, Meta AI on Instagram DMs, and connected booking, all linked together and live in 5 working days.
 
-Clause & Code is based in the UAE and works with businesses worldwide. The site is available in English, with French and Arabic language options.
+Clause & Code works with businesses worldwide. The site is available in English, with French and Arabic language options.
 
 ## The service: AI discoverability
 
@@ -90,5 +90,4 @@ The full site (homepage, blog, contact, booking) is also published in French at 
 
 - Email: support@clauseandcode.com
 - Phone: +971 50 971 8796
-- Location: UAE
 - Website: https://ai.clauseandcode.com/
